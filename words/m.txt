@@ -45,6 +45,7 @@ macallum
 macallums
 macaque
 macaques
+macarena
 macarise
 macarised
 macarises
@@ -55,6 +56,7 @@ macarize
 macarized
 macarizes
 macarizing
+macaron
 macaroni
 macaronic
 macaronically
@@ -88,6 +90,8 @@ macebearers
 maced
 macedoine
 macedoines
+macedonia
+macedonian
 macer
 maceral
 macerals
@@ -376,6 +380,7 @@ macumbas
 mad
 madafu
 madafus
+madagascar
 madam
 madame
 madamed
@@ -1205,6 +1210,7 @@ malate
 malates
 malathion
 malathions
+malawi
 malax
 malaxage
 malaxages
@@ -1219,7 +1225,10 @@ malaxators
 malaxed
 malaxes
 malaxing
+malay
 malaysia
+malaysian
+malbec
 malconformation
 malcontent
 malcontented
@@ -1231,6 +1240,7 @@ maldeployment
 maldeployments
 maldistribution
 maldistributions
+maldives
 male
 maleate
 maleates
@@ -1446,6 +1456,7 @@ mals
 malstick
 malsticks
 malt
+malta
 maltalent
 maltalents
 maltase
@@ -1684,6 +1695,7 @@ mancala
 mancalas
 mancando
 manche
+manchego
 manches
 manchester
 manchesters
@@ -2227,6 +2239,7 @@ manuscripts
 manward
 manwards
 manwise
+manx
 many
 manyata
 manyatas
@@ -2242,6 +2255,7 @@ manzello
 manzellos
 maomao
 maomaos
+maori
 maormor
 maormors
 map
@@ -2271,6 +2285,7 @@ mappists
 maps
 mapstick
 mapsticks
+maputo
 mapwise
 maquette
 maquettes
@@ -2317,6 +2332,7 @@ marasmic
 marasmoid
 marasmus
 marasmuses
+marathi
 marathon
 marathoner
 marathoners
@@ -2545,6 +2561,7 @@ marineras
 mariners
 marines
 mariniere
+mario
 marionberries
 marionberry
 marionette
@@ -3689,6 +3706,8 @@ maungy
 maunna
 mauri
 mauris
+mauritania
+mauritius
 mausolea
 mausolean
 mausoleum
@@ -7097,6 +7116,7 @@ micronation
 micronations
 microneedle
 microneedles
+micronesia
 micronisation
 micronisations
 micronise
@@ -7354,6 +7374,7 @@ micturitions
 mid
 midair
 midairs
+midas
 midband
 midbrain
 midbrains
@@ -8015,6 +8036,7 @@ mimsiest
 mimsy
 mimulus
 mimuluses
+min
 mina
 minable
 minacious
@@ -8078,6 +8100,7 @@ mindshare
 mindshares
 mine
 mineable
+minecraft
 mined
 minefield
 minefields
@@ -8128,6 +8151,7 @@ mineralogizing
 mineralogy
 minerals
 miners
+minerva
 mines
 mineshaft
 mineshafts
@@ -8394,6 +8418,7 @@ minoxidil
 minoxidils
 minshuku
 minshukus
+minsk
 minster
 minsters
 minstrel
@@ -10831,6 +10856,7 @@ mofos
 mofussil
 mofussils
 mog
+mogadishu
 moggan
 moggans
 mogged
@@ -10884,6 +10910,7 @@ moire
 moires
 moiser
 moisers
+moissanite
 moist
 moisted
 moisten
@@ -10982,6 +11009,7 @@ moldiness
 moldinesses
 molding
 moldings
+moldova
 molds
 moldwarp
 moldwarps
@@ -11155,6 +11183,7 @@ monachists
 monacid
 monacidic
 monacids
+monaco
 monact
 monactinal
 monactine
@@ -11317,6 +11346,7 @@ mongo
 mongoe
 mongoes
 mongol
+mongolia
 mongolian
 mongolism
 mongolisms
@@ -11991,6 +12021,7 @@ monoxylons
 monoxylous
 monozygotic
 monozygous
+monrovia
 mons
 monseigneur
 monsieur
@@ -12045,9 +12076,12 @@ montelimar
 montelimars
 montem
 montems
+montenegro
+monterey
 montero
 monteros
 montes
+montevideo
 montgolfier
 montgolfiers
 month
@@ -12520,6 +12554,7 @@ mornes
 morning
 mornings
 morns
+moroccan
 morocco
 moroccos
 moron
@@ -12747,6 +12782,7 @@ moschate
 moschatel
 moschatels
 moschiferous
+moscow
 mose
 mosed
 moselle
@@ -13377,6 +13413,7 @@ moyling
 moyls
 moys
 moz
+mozambique
 moze
 mozed
 mozes
@@ -15071,6 +15108,7 @@ myalist
 myalists
 myall
 myalls
+myanmar
 myases
 myasis
 myasthenia

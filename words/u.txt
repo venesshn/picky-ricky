@@ -61,10 +61,14 @@ ufos
 ug
 ugali
 ugalis
+uganda
+ugandan
+ugg
 ugged
 ugging
 ugh
 ughs
+ugli
 uglied
 uglier
 uglies
@@ -111,6 +115,7 @@ ukelele
 ukeleles
 ukes
 ukraine
+ukrainian
 ukulele
 ukuleles
 ulama
@@ -5334,6 +5339,7 @@ unnourishing
 unnuanced
 unnumbered
 unnurtured
+uno
 unoaked
 unobedient
 unobeyed
@@ -8094,6 +8100,7 @@ upcurve
 upcurved
 upcurves
 upcurving
+upcycle
 updart
 updarted
 updarting
@@ -8835,6 +8842,7 @@ urd
 urde
 urdee
 urds
+urdu
 urdy
 ure
 urea
@@ -9076,6 +9084,7 @@ urtication
 urtications
 urubu
 urubus
+uruguay
 urus
 uruses
 urushiol
@@ -9097,6 +9106,7 @@ usance
 usances
 usaunce
 usaunces
+usb
 use
 useabilities
 useability
@@ -9346,3 +9356,4 @@ uxorious
 uxoriously
 uxoriousness
 uxoriousnesses
+uzbekistan

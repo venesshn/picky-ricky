@@ -403,6 +403,7 @@ taffy
 tafia
 tafias
 tag
+tagalog
 tagalong
 tagalongs
 tagareen
@@ -580,6 +581,7 @@ tainture
 taintures
 taipan
 taipans
+taipei
 taira
 tairas
 tais
@@ -594,8 +596,11 @@ taivered
 taivering
 taivers
 taivert
+taiwan
+taiwanese
 taj
 tajes
+tajikistan
 tajine
 tajines
 tak
@@ -774,6 +779,7 @@ tallied
 tallier
 talliers
 tallies
+tallinn
 tallis
 tallises
 tallish
@@ -923,6 +929,7 @@ tamer
 tamers
 tames
 tamest
+tamil
 tamin
 tamine
 tamines
@@ -1191,6 +1198,7 @@ tanuki
 tanukis
 tanyard
 tanyards
+tanzania
 tanzanite
 tanzanites
 tao
@@ -1592,6 +1600,7 @@ tash
 tashed
 tashes
 tashing
+tashkent
 tasimeter
 tasimeters
 tasimetric
@@ -1776,6 +1785,7 @@ tauromachian
 tauromachies
 tauromachy
 tauromorphous
+taurus
 taus
 taut
 tautaug
@@ -2001,6 +2011,7 @@ tays
 tazza
 tazzas
 tazze
+tbilisi
 tchick
 tchicked
 tchicking
@@ -2347,6 +2358,7 @@ teds
 tedy
 tee
 teed
+teehee
 teeing
 teek
 teel
@@ -2472,6 +2484,7 @@ teguments
 tegumina
 tegus
 tehr
+tehran
 tehrs
 tehsil
 tehsildar
@@ -2965,6 +2978,7 @@ telson
 telsonic
 telsons
 telt
+telugu
 temazepam
 temazepams
 temblor
@@ -4321,6 +4335,7 @@ thacks
 thae
 thagi
 thagis
+thai
 thailand
 thaim
 thairm
@@ -5121,6 +5136,7 @@ thesaurus
 thesauruses
 these
 theses
+theseus
 thesis
 thesmothete
 thesmothetes
@@ -5490,6 +5506,7 @@ thonder
 thong
 thonged
 thongs
+thor
 thoracal
 thoracenteses
 thoracentesis
@@ -5577,6 +5594,7 @@ thorpe
 thorpes
 thorps
 those
+thoth
 thother
 thou
 thoued
@@ -6230,6 +6248,7 @@ tiara
 tiaraed
 tiaras
 tiars
+tibetan
 tibia
 tibiae
 tibial
@@ -6310,6 +6329,7 @@ tictac
 tictacked
 tictacking
 tictacs
+tictactoe
 tictoc
 tictocked
 tictocking
@@ -6990,6 +7010,7 @@ tirailleur
 tirailleurs
 tiramisu
 tiramisus
+tirana
 tirasse
 tirasses
 tire
@@ -7448,6 +7469,7 @@ toggler
 togglers
 toggles
 toggling
+togo
 togs
 togue
 togues
@@ -7790,6 +7812,7 @@ tonettes
 toney
 tong
 tonga
+tongan
 tongas
 tonged
 tonger
@@ -10427,6 +10450,7 @@ tredilles
 tredrille
 tredrilles
 tree
+treecreeper
 treed
 treehopper
 treehoppers
@@ -11374,6 +11398,7 @@ trined
 trines
 tringle
 tringles
+trinidad
 trining
 triniscope
 triniscopes
@@ -12581,6 +12606,7 @@ tsessebe
 tsessebes
 tsetse
 tsetses
+tshirt
 tsigane
 tsiganes
 tsimmes
@@ -12867,6 +12893,7 @@ tuitions
 tuktoo
 tuktoos
 tuktu
+tuktuk
 tuktus
 tuladi
 tuladis
@@ -13070,6 +13097,9 @@ tunier
 tuniest
 tuning
 tunings
+tunis
+tunisia
+tunisian
 tunnage
 tunnages
 tunned
@@ -13106,6 +13136,7 @@ tuppence
 tuppences
 tuppennies
 tuppenny
+tupperware
 tupping
 tups
 tuptowing
@@ -13270,6 +13301,7 @@ turkieses
 turkis
 turkises
 turkish
+turkmenistan
 turkois
 turkoises
 turks
@@ -13526,6 +13558,7 @@ tutworkers
 tutworkman
 tutworkmen
 tutworks
+tuvalu
 tux
 tuxedo
 tuxedoed
@@ -14102,6 +14135,7 @@ typtoed
 typtoing
 typtos
 typy
+tyr
 tyramine
 tyramines
 tyran

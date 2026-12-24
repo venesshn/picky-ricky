@@ -97,6 +97,7 @@ vaded
 vades
 vading
 vadose
+vaduz
 vae
 vaes
 vag
@@ -308,6 +309,7 @@ vallecula
 valleculae
 vallecular
 valleculate
+valletta
 valley
 valleyed
 valleys
@@ -549,7 +551,9 @@ vantbraces
 vantbrass
 vantbrasses
 vants
+vanuatu
 vanward
+vape
 vapid
 vapider
 vapidest
@@ -1434,6 +1438,8 @@ venewe
 venewes
 veney
 veneys
+venezuela
+venezuelan
 venge
 vengeable
 vengeably
@@ -2499,6 +2505,7 @@ victor
 victoress
 victoresses
 victoria
+victorian
 victoriana
 victorias
 victories
@@ -2602,6 +2609,7 @@ vier
 viers
 vies
 vietnam
+vietnamese
 view
 viewable
 viewdata
@@ -2796,6 +2804,7 @@ villous
 villously
 vills
 villus
+vilnius
 vim
 vimana
 vimanas
@@ -3268,6 +3277,7 @@ viselike
 vises
 vishing
 vishings
+vishnu
 visibilities
 visibility
 visible

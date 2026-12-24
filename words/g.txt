@@ -62,6 +62,7 @@ gablets
 gabling
 gabnash
 gabnashes
+gabon
 gaboon
 gaboons
 gabs
@@ -124,6 +125,7 @@ gadzooks
 gae
 gaed
 gaeing
+gaelic
 gaelicise
 gaelicised
 gaelicises
@@ -177,6 +179,7 @@ gagster
 gagsters
 gahnite
 gahnites
+gaia
 gaid
 gaids
 gaieties
@@ -348,6 +351,7 @@ galeres
 gales
 galette
 galettes
+galician
 galilee
 galilees
 galimatias
@@ -860,6 +864,7 @@ gandy
 gane
 ganef
 ganefs
+ganesh
 ganev
 ganevs
 gang
@@ -2654,6 +2659,8 @@ geoprobe
 geoprobes
 georgette
 georgettes
+georgia
+georgian
 georgic
 georgical
 georgics
@@ -2963,6 +2970,7 @@ geyserite
 geyserites
 geysers
 ghana
+ghanaian
 gharial
 gharials
 gharri
@@ -4428,6 +4436,7 @@ glottochronology
 glottogonic
 glottologies
 glottology
+gloucester
 glout
 glouted
 glouting
@@ -5649,6 +5658,7 @@ gorgonized
 gorgonizes
 gorgonizing
 gorgons
+gorgonzola
 gorhen
 gorhens
 gori
@@ -5817,6 +5827,7 @@ gouch
 gouched
 gouches
 gouching
+gouda
 gouge
 gouged
 gouger
@@ -7111,6 +7122,7 @@ gremolatas
 gren
 grenache
 grenaches
+grenada
 grenade
 grenades
 grenadier
@@ -7119,6 +7131,7 @@ grenadilla
 grenadillas
 grenadine
 grenadines
+grendel
 grenned
 grenning
 grens
@@ -8094,6 +8107,7 @@ guarished
 guarishes
 guarishing
 guars
+guatemala
 guava
 guavas
 guayabera
@@ -8313,6 +8327,7 @@ guimping
 guimps
 guinea
 guineas
+guinevere
 guipure
 guipures
 guiro
@@ -8336,8 +8351,10 @@ guitguit
 guitguits
 guizer
 guizers
+gujarati
 gul
 gula
+gulab
 gulag
 gulags
 gular
@@ -8796,8 +8813,10 @@ gutty
 gutzer
 gutzers
 guv
+guvnor
 guvs
 guy
+guyana
 guyed
 guying
 guyle

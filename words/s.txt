@@ -398,6 +398,7 @@ safaris
 safarist
 safarists
 safe
+safebreaker
 safecracker
 safecrackers
 safecracking
@@ -1234,6 +1235,8 @@ samming
 sammy
 samnitis
 samnitises
+samoa
+samoan
 samosa
 samosas
 samovar
@@ -1618,6 +1621,7 @@ sanserif
 sanserifs
 sansevieria
 sansevierias
+sanskrit
 sant
 santa
 santal
@@ -1634,6 +1638,7 @@ santeria
 santerias
 santero
 santeros
+santiago
 santimi
 santims
 santimu
@@ -1825,6 +1830,7 @@ sarabandes
 sarabands
 sarafan
 sarafans
+sarajevo
 saran
 sarangi
 sarangis
@@ -2289,6 +2295,7 @@ saucisses
 saucisson
 saucissons
 saucy
+saudi
 sauerbraten
 sauerbratens
 sauerkraut
@@ -2360,6 +2367,7 @@ sautoire
 sautoires
 sautoirs
 sauts
+sauvignon
 sav
 savable
 savableness
@@ -6137,6 +6145,7 @@ segueing
 segues
 seguidilla
 seguidillas
+segway
 sehri
 sehris
 sei
@@ -6902,6 +6911,7 @@ senecios
 senectitude
 senectitudes
 senega
+senegal
 senegas
 senes
 senescence
@@ -7142,6 +7152,7 @@ sents
 senvies
 senvy
 senza
+seoul
 sepad
 sepadded
 sepadding
@@ -7414,6 +7425,8 @@ seraskier
 seraskierate
 seraskierates
 seraskiers
+serbia
+serbian
 serdab
 serdabs
 sere
@@ -7924,6 +7937,7 @@ setback
 setbacks
 setenant
 setenants
+seth
 setiferous
 setiform
 setigerous
@@ -8190,6 +8204,7 @@ sexually
 sexvalent
 sexy
 sey
+seychelles
 seyen
 seyens
 seys
@@ -9202,6 +9217,7 @@ shidduchim
 shied
 shiel
 shield
+shieldbug
 shielded
 shielder
 shielders
@@ -9249,6 +9265,7 @@ shigellae
 shigellas
 shigelloses
 shigellosis
+shih
 shiitake
 shiitakes
 shikar
@@ -9451,6 +9468,7 @@ shipyards
 shir
 shiralee
 shiralees
+shiraz
 shire
 shired
 shireman
@@ -11381,6 +11399,7 @@ simnel
 simnels
 simoleon
 simoleons
+simon
 simoniac
 simoniacal
 simoniacally
@@ -11580,6 +11599,7 @@ singablenesses
 singalong
 singalongs
 singapore
+singaporean
 singe
 singed
 singeing
@@ -11646,6 +11666,7 @@ singults
 singultus
 singultuses
 sinh
+sinhala
 sinhs
 sinical
 sinicise
@@ -11834,6 +11855,7 @@ sirihs
 siring
 sirings
 siris
+sirius
 sirkar
 sirkars
 sirloin
@@ -11916,6 +11938,7 @@ sistroid
 sistrum
 sistrums
 sists
+sisyphus
 sit
 sitar
 sitarist
@@ -12638,6 +12661,7 @@ skoosh
 skooshed
 skooshes
 skooshing
+skopje
 skort
 skorts
 skosh
@@ -13724,8 +13748,14 @@ sloughing
 sloughis
 sloughs
 sloughy
+slovak
+slovakia
+slovakian
 slove
 sloven
+slovene
+slovenia
+slovenian
 slovenlier
 slovenliest
 slovenlike
@@ -13919,6 +13949,7 @@ sluses
 slush
 slushed
 slushes
+slushie
 slushier
 slushies
 slushiest
@@ -14574,6 +14605,7 @@ snakefish
 snakefishes
 snakehead
 snakeheads
+snakelet
 snakelike
 snakemouth
 snakemouths
@@ -15643,6 +15675,7 @@ sofas
 soffioni
 soffit
 soffits
+sofia
 soft
 softa
 softas
@@ -16175,6 +16208,8 @@ somaesthesias
 somaesthesis
 somaesthesises
 somaesthetic
+somali
+somalia
 soman
 somans
 somas
@@ -18586,6 +18621,7 @@ spiderier
 spideriest
 spiderish
 spiderlike
+spiderling
 spiderman
 spidermen
 spiders
@@ -20665,6 +20701,7 @@ staffages
 staffed
 staffer
 staffers
+staffie
 staffing
 staffman
 staffmen
@@ -20673,6 +20710,7 @@ staffriders
 staffroom
 staffrooms
 staffs
+staffy
 stag
 stage
 stageable
@@ -21185,6 +21223,7 @@ stargazes
 stargazey
 stargazing
 stargazings
+stargazy
 staring
 staringly
 starings
@@ -22001,6 +22040,7 @@ stepbrother
 stepbrothers
 stepchild
 stepchildren
+stepdad
 stepdame
 stepdames
 stepdancer
@@ -22025,6 +22065,7 @@ steplike
 stepmother
 stepmotherly
 stepmothers
+stepmum
 stepney
 stepneys
 stepover
@@ -22612,6 +22653,7 @@ stiltinesses
 stilting
 stiltings
 stiltish
+stilton
 stilts
 stilty
 stim
@@ -22871,6 +22913,7 @@ stockholder
 stockholders
 stockholding
 stockholdings
+stockholm
 stockhorse
 stockhorses
 stockier
@@ -23717,6 +23760,7 @@ strategize
 strategized
 strategizes
 strategizing
+stratego
 strategy
 strath
 straths
@@ -24144,6 +24188,7 @@ strikingnesses
 strikings
 strim
 strimmed
+strimmer
 strimming
 strims
 string
@@ -25671,6 +25716,7 @@ subluxates
 subluxating
 subluxation
 subluxations
+submachine
 subman
 submanager
 submanagers
@@ -26699,6 +26745,7 @@ sud
 sudamen
 sudamina
 sudaminal
+sudan
 sudaria
 sudaries
 sudarium
@@ -28928,6 +28975,7 @@ suricate
 suricates
 surimi
 surimis
+suriname
 suring
 surjection
 surjections
@@ -29322,6 +29370,7 @@ suture
 sutured
 sutures
 suturing
+suva
 suzerain
 suzerains
 suzerainties
@@ -29388,6 +29437,7 @@ swagshop
 swagshops
 swagsman
 swagsmen
+swahili
 swail
 swails
 swain
@@ -29602,6 +29652,7 @@ swayling
 swaylings
 swayls
 sways
+swaziland
 swazzle
 swazzles
 sweal
@@ -31119,6 +31170,8 @@ syren
 syrens
 syrette
 syrettes
+syria
+syrian
 syringa
 syringas
 syringe

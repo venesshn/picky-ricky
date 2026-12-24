@@ -69,6 +69,7 @@ yahoos
 yahrzeit
 yahrzeits
 yahs
+yahtzee
 yaird
 yairds
 yak
@@ -455,6 +456,7 @@ yelpings
 yelps
 yelt
 yelts
+yemen
 yemmer
 yemmers
 yen
@@ -478,6 +480,7 @@ yerd
 yerded
 yerding
 yerds
+yerevan
 yerk
 yerked
 yerking
@@ -562,6 +565,7 @@ yickers
 yid
 yidaki
 yidakis
+yiddish
 yids
 yield
 yieldable
@@ -784,6 +788,7 @@ yorp
 yorped
 yorping
 yorps
+yoruba
 yottabyte
 yottabytes
 you
@@ -845,6 +850,7 @@ youths
 youthsome
 youthy
 youtube
+youtuber
 yow
 yowe
 yowed
@@ -872,6 +878,7 @@ ypsiliform
 ypsiloid
 ypsilon
 ypsilons
+yr
 yrapt
 yravished
 yrent

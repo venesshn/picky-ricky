@@ -159,6 +159,7 @@ packway
 packways
 paclitaxel
 paclitaxels
+pacman
 paco
 pacos
 pacs
@@ -175,6 +176,7 @@ pacy
 pad
 padang
 padangs
+padano
 padauk
 padauks
 padded
@@ -211,6 +213,7 @@ paddywacking
 paddywacks
 paddywhack
 paddywhacks
+padel
 padella
 padellas
 pademelon
@@ -514,6 +517,7 @@ pajock
 pajocke
 pajockes
 pajocks
+pak
 pakahi
 pakahis
 pakapoo
@@ -527,6 +531,7 @@ pakihis
 pakirikiri
 pakirikiris
 pakistan
+pakistani
 pakka
 pakoko
 pakokos
@@ -663,6 +668,7 @@ palatinates
 palatine
 palatines
 palating
+palau
 palaver
 palavered
 palaverer
@@ -764,6 +770,7 @@ paleozoology
 paler
 pales
 palest
+palestine
 palestra
 palestrae
 palestral
@@ -1416,6 +1423,7 @@ panmixia
 panmixias
 panmixis
 panmixises
+panna
 pannage
 pannages
 panne
@@ -2072,6 +2080,7 @@ paragraphing
 paragraphist
 paragraphists
 paragraphs
+paraguay
 paraheliotropic
 parahydrogen
 parahydrogens
@@ -3298,10 +3307,12 @@ pashm
 pashmina
 pashminas
 pashms
+pashto
 pasigraphic
 pasigraphical
 pasigraphies
 pasigraphy
+paso
 pasodoble
 pasodobles
 paspalum
@@ -3414,6 +3425,7 @@ passionating
 passioned
 passionflower
 passionflowers
+passionfruit
 passioning
 passionless
 passionlessly
@@ -4884,6 +4896,8 @@ pekepoo
 pekepoos
 pekes
 pekin
+pekinese
+pekingese
 pekins
 pekoe
 pekoes
@@ -5342,6 +5356,7 @@ penoncel
 penoncelle
 penoncelles
 penoncels
+penpal
 penpoint
 penpoints
 penpusher
@@ -5641,6 +5656,7 @@ pepperiness
 pepperinesses
 peppering
 pepperings
+pepperjack
 peppermill
 peppermills
 peppermint
@@ -5662,6 +5678,7 @@ peppinesses
 pepping
 peppy
 peps
+pepsi
 pepsin
 pepsinate
 pepsinated
@@ -6792,7 +6809,9 @@ perseities
 perseity
 perseline
 perselines
+persephone
 perses
+perseus
 perseverance
 perseverances
 perseverant
@@ -6810,6 +6829,7 @@ persevered
 perseveres
 persevering
 perseveringly
+persian
 persicaria
 persicarias
 persico
@@ -7063,6 +7083,7 @@ peruser
 perusers
 peruses
 perusing
+peruvian
 perv
 pervade
 pervaded
@@ -7977,6 +7998,7 @@ phialling
 phials
 philabeg
 philabegs
+philadelphia
 philadelphus
 philadelphuses
 philamot
@@ -8218,6 +8240,7 @@ phobism
 phobisms
 phobist
 phobists
+phobos
 phoca
 phocae
 phocas
@@ -9653,6 +9676,7 @@ picking
 pickings
 pickins
 pickle
+pickleball
 pickled
 pickler
 picklers
@@ -9740,6 +9764,7 @@ picrotoxins
 pics
 pictarnie
 pictarnies
+pictionary
 pictogram
 pictograms
 pictograph
@@ -10316,6 +10341,7 @@ pimentos
 piments
 pimiento
 pimientos
+pimms
 pimp
 pimped
 pimpernel
@@ -13264,6 +13290,7 @@ pokeful
 pokefuls
 pokelogan
 pokelogans
+pokemon
 poker
 pokerish
 pokerishly
@@ -13298,6 +13325,7 @@ polarimeters
 polarimetric
 polarimetries
 polarimetry
+polaris
 polarisable
 polarisation
 polarisations
@@ -14217,6 +14245,7 @@ pomegranate
 pomegranates
 pomelo
 pomelos
+pomeranian
 pomeroy
 pomeroys
 pomes
@@ -14459,6 +14488,7 @@ pooch
 pooched
 pooches
 pooching
+poochon
 pood
 poodle
 poodles
@@ -14735,6 +14765,7 @@ porcine
 porcini
 porcinis
 porcino
+porcupette
 porcupine
 porcupines
 porcupinish
@@ -15048,6 +15079,7 @@ posaunes
 pose
 poseable
 posed
+poseidon
 poser
 poserish
 posers
@@ -16242,6 +16274,7 @@ pragmatizer
 pragmatizers
 pragmatizes
 pragmatizing
+prague
 prahu
 prahus
 prairie
@@ -18715,6 +18748,7 @@ pretheater
 pretold
 pretonic
 pretor
+pretoria
 pretorial
 pretorian
 pretorians
@@ -20284,6 +20318,7 @@ promethazine
 promethazines
 prometheum
 prometheums
+prometheus
 promethium
 promethiums
 prometric
@@ -22513,6 +22548,7 @@ puffbird
 puffbirds
 puffed
 puffer
+pufferfish
 pufferies
 puffers
 puffery
@@ -23043,6 +23079,7 @@ punitively
 punitiveness
 punitivenesses
 punitory
+punjabi
 punji
 punjis
 punk
@@ -23640,6 +23677,7 @@ puzzling
 puzzlingly
 puzzolana
 puzzolanas
+pvc
 pya
 pyaemia
 pyaemias
@@ -23755,6 +23793,7 @@ pyogenic
 pyoid
 pyoner
 pyoners
+pyongyang
 pyonings
 pyorrhea
 pyorrheal

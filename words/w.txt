@@ -1050,6 +1050,7 @@ washiness
 washinesses
 washing
 washings
+washington
 washingtonia
 washingtonias
 washins
@@ -2318,6 +2319,7 @@ wetly
 wetness
 wetnesses
 wetproof
+wetroom
 wets
 wetsuit
 wetsuits
@@ -3786,6 +3788,7 @@ windgalled
 windgalls
 windgun
 windguns
+windhoek
 windhover
 windhovers
 windier
@@ -3973,6 +3976,7 @@ winkingly
 winkings
 winkle
 winkled
+winklepicker
 winkler
 winklers
 winkles
@@ -5003,6 +5007,7 @@ wordings
 wordish
 wordishness
 wordishnesses
+wordle
 wordless
 wordlessly
 wordlessness

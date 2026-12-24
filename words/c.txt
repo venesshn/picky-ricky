@@ -387,6 +387,7 @@ caenogenesis
 caenogenetic
 caeoma
 caeomas
+caerphilly
 caerule
 caerulean
 caesalpinoid
@@ -521,6 +522,7 @@ cairnier
 cairniest
 cairns
 cairny
+cairo
 caisson
 caissons
 caitiff
@@ -949,6 +951,7 @@ callistemon
 callistemons
 callisthenic
 callisthenics
+callisto
 callithump
 callithumpian
 callithumps
@@ -1192,6 +1195,7 @@ cambistry
 cambists
 cambium
 cambiums
+cambodia
 camboge
 camboges
 cambogia
@@ -1235,6 +1239,7 @@ camelots
 camelries
 camelry
 camels
+camembert
 cameo
 cameoed
 cameoing
@@ -1258,6 +1263,7 @@ camerlengo
 camerlengos
 camerlingo
 camerlingos
+cameroon
 cames
 camese
 cameses
@@ -1352,6 +1358,7 @@ camped
 camper
 camperies
 campers
+campervan
 campery
 campesino
 campesinos
@@ -1494,6 +1501,7 @@ canaster
 canasters
 canbank
 canbanks
+canberra
 cancan
 cancans
 cancel
@@ -1999,6 +2007,7 @@ canto
 canton
 cantonal
 cantoned
+cantonese
 cantoning
 cantonisation
 cantonisations
@@ -2463,6 +2472,7 @@ caracal
 caracals
 caracara
 caracaras
+caracas
 carack
 caracks
 caracol
@@ -2821,6 +2831,7 @@ cardialgy
 cardias
 cardie
 cardies
+cardiff
 cardigan
 cardiganed
 cardigans
@@ -3903,6 +3914,7 @@ catafalco
 catafalcoes
 catafalque
 catafalques
+catalan
 catalase
 catalases
 catalatic
@@ -3982,6 +3994,7 @@ catamount
 catamountain
 catamountains
 catamounts
+catan
 catananche
 catananches
 catapan
@@ -4619,6 +4632,7 @@ cavalries
 cavalry
 cavalryman
 cavalrymen
+cavapoo
 cavas
 cavass
 cavasses
@@ -4942,6 +4956,7 @@ celotexes
 cels
 celsitude
 celsitudes
+celsius
 celt
 celts
 cembali
@@ -5260,6 +5275,7 @@ centuries
 centurion
 centurions
 century
+ceo
 ceorl
 ceorlish
 ceorls
@@ -5355,6 +5371,7 @@ ceratopsid
 ceratopsids
 cerberean
 cerberian
+cerberus
 cercal
 cercaria
 cercariae
@@ -5659,6 +5676,7 @@ chabuks
 chace
 chaced
 chaces
+chacha
 chachka
 chachkas
 chacing
@@ -6946,6 +6964,7 @@ cheesepresses
 cheeses
 cheesesteak
 cheesesteaks
+cheesestring
 cheesetaster
 cheesetasters
 cheesevat
@@ -7019,6 +7038,7 @@ chelp
 chelped
 chelping
 chelps
+chelsea
 cheluviation
 cheluviations
 chemautotroph
@@ -7185,6 +7205,7 @@ chermoulas
 chernozem
 chernozemic
 chernozems
+cherokee
 cheroot
 cheroots
 cherried
@@ -7571,6 +7592,7 @@ childproofs
 children
 childs
 chile
+chilean
 chiles
 chili
 chiliad
@@ -9420,6 +9442,7 @@ cinctures
 cincturing
 cinder
 cindered
+cinderella
 cindering
 cinderous
 cinders
@@ -11457,6 +11480,7 @@ cludgie
 cludgies
 clue
 clued
+cluedo
 clueing
 clueless
 clues
@@ -12048,6 +12072,7 @@ cockerels
 cockering
 cockernonies
 cockernony
+cockerpoo
 cockers
 cocket
 cockets
@@ -12942,6 +12967,7 @@ cokernut
 cokernuts
 cokes
 cokeses
+cokey
 cokier
 cokiest
 coking
@@ -13394,6 +13420,9 @@ colognes
 cologs
 colombard
 colombards
+colombia
+colombian
+colombo
 colon
 colone
 colonel
@@ -14342,6 +14371,7 @@ comodo
 comonomer
 comonomers
 comorbid
+comoros
 comose
 comous
 comp
@@ -16240,6 +16270,7 @@ conkiest
 conking
 conks
 conky
+conman
 conn
 connascence
 connascences
@@ -18092,6 +18123,7 @@ coped
 copemate
 copemates
 copen
+copenhagen
 copens
 copepod
 copepods
@@ -18752,6 +18784,7 @@ cornily
 corniness
 corninesses
 corning
+cornish
 cornist
 cornists
 cornland
@@ -22036,6 +22069,8 @@ croaking
 croakings
 croaks
 croaky
+croatia
+croatian
 croc
 croceate
 crocein
@@ -22126,6 +22161,7 @@ cronish
 cronk
 cronker
 cronkest
+cronus
 crony
 cronyism
 cronyisms
@@ -22980,6 +23016,7 @@ cub
 cuba
 cubage
 cubages
+cuban
 cubane
 cubanelle
 cubanelles
@@ -24801,3 +24838,5 @@ czaritsas
 czaritza
 czaritzas
 czars
+czech
+czechia

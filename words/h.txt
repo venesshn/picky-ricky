@@ -592,6 +592,7 @@ hairy
 hairyback
 hairybacks
 haith
+haiti
 haj
 hajes
 haji
@@ -1358,6 +1359,7 @@ hankies
 hanking
 hanks
 hanky
+hanoi
 hansa
 hansardise
 hansardised
@@ -1512,6 +1514,7 @@ haranguer
 haranguers
 harangues
 haranguing
+harare
 harass
 harassed
 harassedly
@@ -2188,6 +2191,7 @@ hauntings
 haunts
 hauriant
 haurient
+hausa
 hause
 haused
 hausen
@@ -2220,6 +2224,7 @@ hauteur
 hauteurs
 hauyne
 hauynes
+havana
 havarti
 havartis
 havdalah
@@ -2263,6 +2268,7 @@ havockers
 havocking
 havocs
 haw
+hawaiian
 hawala
 hawalas
 hawbuck
@@ -2439,6 +2445,7 @@ headboard
 headboards
 headborough
 headboroughs
+headbutt
 headcase
 headcases
 headchair
@@ -2595,6 +2602,7 @@ headstreams
 headstrong
 headstrongly
 headstrongness
+headteacher
 headwaiter
 headwaiters
 headwall
@@ -2924,6 +2932,7 @@ hebraize
 hebraized
 hebraizes
 hebraizing
+hebrew
 hecatomb
 hecatombs
 hech
@@ -3140,6 +3149,7 @@ heil
 heiled
 heiling
 heils
+heimdall
 heimish
 heinie
 heinies
@@ -3187,6 +3197,7 @@ heldentenor
 heldentenors
 hele
 heled
+helen
 helenium
 heleniums
 heles
@@ -3478,6 +3489,7 @@ helpmates
 helpmeet
 helpmeets
 helps
+helsinki
 helve
 helved
 helves
@@ -3799,6 +3811,7 @@ hence
 henceforth
 henceforward
 henceforwards
+hench
 henchman
 henchmen
 henchperson
@@ -3943,6 +3956,7 @@ hepatotoxicities
 hepatotoxicity
 hepcat
 hepcats
+hephaestus
 hephthemimer
 hephthemimeral
 hephthemimers
@@ -3998,6 +4012,8 @@ heptavalent
 heptose
 heptoses
 her
+hera
+heracles
 herald
 heralded
 heraldic
@@ -4223,6 +4239,7 @@ hermeneutically
 hermeneutics
 hermeneutist
 hermeneutists
+hermes
 hermetic
 hermetical
 hermetically
@@ -5299,6 +5316,7 @@ hindgut
 hindguts
 hindhead
 hindheads
+hindi
 hindleg
 hindlegs
 hindmost
@@ -5347,6 +5365,7 @@ hiois
 hip
 hipbone
 hipbones
+hiphop
 hiphugger
 hipless
 hiplike
@@ -5969,6 +5988,7 @@ hogh
 hoghood
 hoghoods
 hoghs
+hoglet
 hoglike
 hogmanay
 hogmanays
@@ -6788,6 +6808,7 @@ hondled
 hondles
 hondling
 honds
+honduras
 hone
 honed
 honer
@@ -7155,6 +7176,7 @@ horahs
 horal
 horary
 horas
+horchata
 horde
 horded
 hordein
@@ -7389,6 +7411,7 @@ horsepox
 horsepoxes
 horserace
 horseraces
+horseracing
 horseradish
 horseradishes
 horses
@@ -7443,6 +7466,7 @@ horticulture
 horticultures
 horticulturist
 horticulturists
+horus
 hos
 hosanna
 hosannaed
@@ -7849,6 +7873,7 @@ hovertrain
 hovertrains
 hoves
 hoving
+hovis
 how
 howbe
 howbeit
@@ -7940,6 +7965,7 @@ huaracho
 huarachos
 hub
 hubbies
+hubble
 hubbly
 hubbub
 hubbuboo
@@ -8335,6 +8361,7 @@ humourful
 humouring
 humourless
 humourlessness
+humourous
 humours
 humoursome
 humoursomeness
@@ -8396,6 +8423,7 @@ hundredweights
 hung
 hungan
 hungans
+hungarian
 hungary
 hunger
 hungered

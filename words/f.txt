@@ -350,6 +350,7 @@ fahlerz
 fahlerzes
 fahlore
 fahlores
+fahrenheit
 fahs
 faible
 faibles
@@ -834,6 +835,7 @@ fansite
 fansites
 fansub
 fansubs
+fanta
 fantabulous
 fantad
 fantads
@@ -1098,6 +1100,7 @@ farse
 farsed
 farseeing
 farses
+farsi
 farside
 farsides
 farsighted
@@ -2944,6 +2947,7 @@ fibulae
 fibular
 fibulas
 fice
+ficelle
 fices
 fiche
 fiches
@@ -3226,6 +3230,7 @@ figurist
 figurists
 figwort
 figworts
+fiji
 fike
 fiked
 fikeries
@@ -3348,6 +3353,7 @@ filiopietistic
 filioque
 filioques
 filipendulous
+filipino
 filister
 filisters
 filius
@@ -3703,6 +3709,7 @@ finnicky
 finnier
 finniest
 finning
+finnish
 finnmark
 finnmarks
 finnochio
@@ -7633,6 +7640,7 @@ fortnight
 fortnightlies
 fortnightly
 fortnights
+fortnite
 fortress
 fortressed
 fortresses
@@ -8294,6 +8302,7 @@ frapped
 frappee
 frappes
 frapping
+frappuccino
 fraps
 fras
 frascati
@@ -8531,6 +8540,7 @@ freethinking
 freethinkings
 freetier
 freetiest
+freetown
 freets
 freety
 freeware
@@ -8705,6 +8715,7 @@ frettings
 fretty
 fretwork
 fretworks
+freya
 friabilities
 friability
 friable
@@ -8793,6 +8804,7 @@ frigates
 frigatoon
 frigatoons
 friges
+frigg
 frigged
 frigger
 friggers
@@ -9247,6 +9259,7 @@ frowzily
 frowziness
 frowzinesses
 frowzy
+froyo
 froze
 frozen
 frozenly
@@ -9317,6 +9330,7 @@ fruiteresses
 fruiteries
 fruiters
 fruitery
+fruitfly
 fruitful
 fruitfuller
 fruitfullest

@@ -107,6 +107,7 @@ daedal
 daedalean
 daedalian
 daedalic
+daedalus
 daeing
 daemon
 daemones
@@ -256,6 +257,7 @@ dairies
 dairy
 dairying
 dairyings
+dairylea
 dairymaid
 dairymaids
 dairyman
@@ -270,6 +272,7 @@ daisy
 daisywheel
 daisywheels
 dak
+dakar
 daker
 dakered
 dakerhen
@@ -353,6 +356,7 @@ damascened
 damascenes
 damascening
 damascenings
+damascus
 damask
 damasked
 damaskeen
@@ -3445,6 +3449,7 @@ deigning
 deigns
 deil
 deils
+deimos
 deindex
 deindexed
 deindexes
@@ -3652,6 +3657,7 @@ delft
 delfts
 delftware
 delftwares
+delhi
 deli
 delibate
 delibated
@@ -4029,6 +4035,7 @@ demersions
 demes
 demesne
 demesnes
+demeter
 demeton
 demetons
 demibastion
@@ -6916,6 +6923,7 @@ dezincked
 dezincking
 dezincs
 dhak
+dhaka
 dhaks
 dhal
 dhals
@@ -7252,6 +7260,7 @@ diamonds
 diamorphine
 diamorphines
 diamyl
+diana
 diandries
 diandrous
 diandry
@@ -8636,6 +8645,7 @@ diolefins
 diols
 dionysiac
 dionysian
+dionysus
 diophysite
 diophysites
 diopside
@@ -12349,6 +12359,7 @@ dizzinesses
 dizzy
 dizzying
 dizzyingly
+dj
 djebel
 djebels
 djellaba
@@ -12359,6 +12370,7 @@ djembe
 djembes
 djibbah
 djibbahs
+djibouti
 djin
 djinn
 djinni
@@ -12388,6 +12400,7 @@ dobbins
 dobby
 dobchick
 dobchicks
+doberman
 dobhash
 dobhashes
 dobie
@@ -12671,6 +12684,7 @@ dogearing
 dogears
 dogeate
 dogeates
+dogecoin
 dogedom
 dogedoms
 doges
@@ -12823,6 +12837,7 @@ dogwood
 dogwoods
 dogy
 doh
+doha
 dohs
 dohyo
 dohyos
@@ -13089,6 +13104,7 @@ domineers
 dominees
 domines
 doming
+dominica
 dominical
 dominick
 dominicker
@@ -14227,6 +14243,7 @@ dragonet
 dragonets
 dragonflies
 dragonfly
+dragonfruit
 dragonhead
 dragonheads
 dragonise

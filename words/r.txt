@@ -1,3 +1,4 @@
+ra
 rabanna
 rabannas
 rabat
@@ -1395,6 +1396,7 @@ rapturous
 rapturously
 rapturousness
 rapturousnesses
+rapunzel
 rare
 rarebit
 rarebits
@@ -11021,6 +11023,7 @@ rex
 rexes
 rexine
 rexines
+reykjavik
 reynard
 reynards
 rez
@@ -11579,6 +11582,7 @@ ribbony
 ribby
 ribcage
 ribcages
+ribena
 ribes
 ribeye
 ribeyes
@@ -11871,6 +11875,7 @@ riftless
 rifts
 rifty
 rig
+riga
 rigadoon
 rigadoons
 rigamarole
@@ -12478,6 +12483,7 @@ rivo
 rivulet
 rivulets
 rivulose
+riyadh
 riyal
 riyals
 riz
@@ -12617,6 +12623,7 @@ robinias
 robins
 roble
 robles
+roblox
 roborant
 roborants
 roborating
@@ -12718,6 +12725,7 @@ rockling
 rocklings
 rockoon
 rockoons
+rockpool
 rockrose
 rockroses
 rocks
@@ -12931,6 +12939,7 @@ rollercoaster
 rollercoastered
 rollercoasters
 rollers
+rollerskate
 rollick
 rollicked
 rollicking
@@ -12955,6 +12964,7 @@ rolls
 rolltop
 rollway
 rollways
+roly
 rom
 roma
 romage
@@ -12978,6 +12988,8 @@ romancing
 romancings
 romanesco
 romanescos
+romania
+romanian
 romanicite
 romanicites
 romanisation
@@ -13300,6 +13312,7 @@ roping
 ropings
 ropy
 roque
+roquefort
 roquelaure
 roquelaures
 roques
@@ -14458,6 +14471,7 @@ rumouring
 rumours
 rump
 rumped
+rumpelstiltskin
 rumpies
 rumping
 rumple
@@ -14768,6 +14782,7 @@ ruttishly
 ruttishness
 ruttishnesses
 rutty
+rwanda
 rya
 ryal
 ryals

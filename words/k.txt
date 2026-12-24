@@ -49,6 +49,7 @@ kabobs
 kabs
 kabuki
 kabukis
+kabul
 kaccha
 kacchas
 kacha
@@ -314,6 +315,7 @@ kamises
 kamme
 kamokamo
 kamokamos
+kampala
 kampong
 kampongs
 kamseen
@@ -583,6 +585,7 @@ katharometer
 katharometers
 katharses
 katharsis
+kathmandu
 kathodal
 kathode
 kathodes
@@ -659,6 +662,7 @@ kazachki
 kazachoc
 kazachocs
 kazachok
+kazakhstan
 kazatski
 kazatskies
 kazatsky
@@ -972,6 +976,7 @@ kentledge
 kentledges
 kents
 kenya
+kenyan
 kep
 kephalic
 kephalics
@@ -1314,6 +1319,7 @@ khaph
 khaphs
 kharif
 kharifs
+khartoum
 khat
 khats
 khaya
@@ -1359,6 +1365,7 @@ khirkahs
 khis
 khitmutgar
 khitmutgars
+khmer
 khodja
 khodjas
 khoja
@@ -1575,6 +1582,7 @@ kievs
 kif
 kiff
 kifs
+kigali
 kight
 kights
 kike
@@ -1901,8 +1909,10 @@ kingship
 kingships
 kingside
 kingsides
+kingsmill
 kingsnake
 kingsnakes
+kingston
 kingwood
 kingwoods
 kinin
@@ -1937,6 +1947,7 @@ kinreds
 kins
 kinsfolk
 kinsfolks
+kinshasa
 kinship
 kinships
 kinsman
@@ -1980,6 +1991,7 @@ kirbehs
 kirbigrip
 kirbigrips
 kirby
+kiribati
 kirigami
 kirigamis
 kirimon
@@ -2155,6 +2167,7 @@ kiwifruit
 kiwifruits
 kiwis
 kiwisports
+kizomba
 klang
 klangfarbe
 klangfarbes
@@ -2843,6 +2856,7 @@ koshering
 koshers
 kosmos
 kosmoses
+kosovo
 koss
 kosses
 kotahitanga
@@ -2978,6 +2992,7 @@ krimmers
 kris
 krised
 krises
+krishna
 krising
 kromeskies
 kromesky
@@ -3065,6 +3080,7 @@ kulans
 kulas
 kulbasa
 kulbasas
+kulcha
 kulfi
 kulfis
 kultur
@@ -3113,6 +3129,7 @@ kurchatovium
 kurchatoviums
 kurdaitcha
 kurdaitchas
+kurdish
 kurfuffle
 kurfuffled
 kurfuffles
@@ -3153,6 +3170,7 @@ kutu
 kutus
 kuvasz
 kuvaszok
+kuwait
 kuzu
 kuzus
 kvas
@@ -3220,6 +3238,7 @@ kyboshing
 kydst
 kye
 kyes
+kyiv
 kyle
 kyles
 kylices
@@ -3254,6 +3273,7 @@ kypes
 kyphoses
 kyphosis
 kyphotic
+kyrgyzstan
 kyrie
 kyrielle
 kyrielles

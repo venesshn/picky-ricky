@@ -833,6 +833,7 @@ abthane
 abthanes
 abubble
 abuilding
+abuja
 abulia
 abulias
 abulic
@@ -1339,6 +1340,7 @@ accoyed
 accoying
 accoyld
 accoys
+accra
 accredit
 accreditable
 accreditation
@@ -1607,6 +1609,7 @@ achieves
 achieving
 achillea
 achilleas
+achilles
 achimenes
 achiness
 achinesses
@@ -2320,6 +2323,7 @@ addies
 adding
 addings
 addio
+addis
 additament
 additaments
 addition
@@ -3728,6 +3732,7 @@ affying
 afghan
 afghani
 afghanis
+afghanistan
 afghans
 aficionada
 aficionadas
@@ -3756,6 +3761,7 @@ afreets
 afresh
 africa
 african
+afrikaans
 afrit
 afrits
 afro
@@ -4628,6 +4634,7 @@ airdropped
 airdropping
 airdrops
 aired
+airedale
 airer
 airers
 airest
@@ -4872,6 +4879,7 @@ alackaday
 alacrities
 alacritous
 alacrity
+aladdin
 alae
 alaiment
 alaiments
@@ -4944,6 +4952,8 @@ alb
 alba
 albacore
 albacores
+albania
+albanian
 albarelli
 albarello
 albarellos
@@ -5312,6 +5322,8 @@ algebraically
 algebraist
 algebraists
 algebras
+algeria
+algerian
 algerine
 algerines
 algeses
@@ -5328,6 +5340,7 @@ algidities
 algidity
 algidness
 algidnesses
+algiers
 algin
 alginate
 alginates
@@ -6163,6 +6176,7 @@ alps
 already
 alright
 als
+alsatian
 alsike
 alsikes
 also
@@ -6750,6 +6764,7 @@ amerciaments
 amercing
 america
 american
+americano
 americium
 americiums
 ames
@@ -6765,6 +6780,7 @@ amethysts
 ametropia
 ametropias
 ametropic
+amharic
 ami
 amia
 amiabilities
@@ -7259,6 +7275,7 @@ amritattvas
 amrits
 amsinckia
 amsinckias
+amsterdam
 amtman
 amtmans
 amtrac
@@ -7882,6 +7899,7 @@ andesyte
 andesytes
 andiron
 andirons
+andorra
 andouille
 andouilles
 andouillette
@@ -8458,6 +8476,7 @@ anisotropies
 anisotropism
 anisotropisms
 anisotropy
+ankara
 anker
 ankerite
 ankerites
@@ -8842,6 +8861,7 @@ antalkalies
 antalkaline
 antalkalines
 antalkalis
+antananarivo
 antaphrodisiac
 antaphrodisiacs
 antar
@@ -10173,6 +10193,7 @@ antsiness
 antsinesses
 antsy
 antwackie
+anubis
 anucleate
 anucleated
 anural
@@ -11518,6 +11539,7 @@ araks
 aralia
 araliaceous
 aralias
+aramaic
 arame
 arames
 aramid
@@ -12085,6 +12107,7 @@ argentiferous
 argentina
 argentine
 argentines
+argentinian
 argentite
 argentites
 argentous
@@ -12286,6 +12309,8 @@ armbands
 armchair
 armchairs
 armed
+armenia
+armenian
 armer
 armers
 armet
@@ -12662,6 +12687,7 @@ artefacts
 artefactual
 artel
 artels
+artemis
 artemisia
 artemisias
 artemisinin
@@ -12747,6 +12773,7 @@ arthrospore
 arthrospores
 arthrosporic
 arthrosporous
+arthur
 arti
 artic
 artichoke
@@ -13921,6 +13948,7 @@ astuter
 astutest
 astylar
 asudden
+asuncion
 asunder
 aswarm
 asway
@@ -14066,10 +14094,12 @@ atheling
 athelings
 athematic
 athematically
+athena
 athenaeum
 athenaeums
 atheneum
 atheneums
+athens
 atheological
 atheologies
 atheology
@@ -14909,6 +14939,7 @@ australopithecine
 australopithecines
 australs
 austria
+austrian
 austringer
 austringers
 ausubo
@@ -16050,6 +16081,7 @@ azeotropes
 azeotropic
 azeotropies
 azeotropy
+azerbaijan
 azerty
 azide
 azides

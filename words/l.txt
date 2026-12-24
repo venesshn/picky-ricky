@@ -906,6 +906,7 @@ lanais
 lanas
 lanate
 lanated
+lancashire
 lance
 lanced
 lancegay
@@ -914,6 +915,7 @@ lancejack
 lancejacks
 lancelet
 lancelets
+lancelot
 lanceolar
 lanceolate
 lanceolated
@@ -1220,10 +1222,13 @@ lanyard
 lanyards
 lanzknecht
 lanzknechts
+lao
 laodicean
 laodiceans
 laogai
 laogais
+laos
+laotian
 lap
 laparoscope
 laparoscopes
@@ -1390,6 +1395,7 @@ lariat
 lariated
 lariating
 lariats
+larimar
 larine
 laris
 lark
@@ -1790,6 +1796,8 @@ latticino
 lattin
 lattins
 latu
+latvia
+latvian
 lauan
 lauans
 lauch
@@ -2420,6 +2428,8 @@ leavings
 leavy
 leaze
 leazes
+lebanese
+lebanon
 lebbek
 lebbeks
 leben
@@ -2807,6 +2817,7 @@ lehrs
 lehua
 lehuas
 lei
+leicester
 leidger
 leidgers
 leiger
@@ -3039,6 +3050,7 @@ lentos
 lentous
 lenvoy
 lenvoys
+leonberger
 leone
 leones
 leonine
@@ -3165,6 +3177,7 @@ lesion
 lesioned
 lesioning
 lesions
+lesotho
 lespedeza
 lespedezas
 less
@@ -3692,6 +3705,7 @@ liberations
 liberator
 liberators
 liberatory
+liberia
 libero
 liberos
 libers
@@ -3755,6 +3769,8 @@ librettos
 libri
 libriform
 libs
+libya
+libyan
 lice
 licence
 licenced
@@ -3872,6 +3888,7 @@ lids
 lie
 liebfraumilch
 liebfraumilchs
+liechtenstein
 lied
 lieder
 lief
@@ -4070,6 +4087,7 @@ lightplane
 lightplanes
 lightproof
 lights
+lightsaber
 lightship
 lightships
 lightsome
@@ -4082,6 +4100,7 @@ lightweight
 lightweights
 lightwood
 lightwoods
+lightyear
 lignage
 lignages
 lignaloes
@@ -4250,6 +4269,7 @@ limbo
 limbos
 limbous
 limbs
+limburger
 limburgite
 limburgites
 limbus
@@ -4923,6 +4943,7 @@ lirks
 lirot
 liroth
 lis
+lisbon
 lisente
 lisk
 lisks
@@ -5212,6 +5233,8 @@ lithotritor
 lithotritors
 lithotrity
 liths
+lithuania
+lithuanian
 litigable
 litigant
 litigants
@@ -5401,6 +5424,7 @@ lizard
 lizards
 lizzie
 lizzies
+ljubljana
 llama
 llamas
 llanero
@@ -6008,7 +6032,9 @@ loiterings
 loiters
 loke
 lokes
+loki
 lokshen
+lol
 loligo
 loligos
 lolium
@@ -6148,6 +6174,7 @@ longlist
 longlisted
 longlisting
 longlists
+longlived
 longly
 longneck
 longnecks
@@ -6817,6 +6844,7 @@ lozenges
 lozengy
 lozens
 luach
+luanda
 luau
 luaus
 lubbard
@@ -7315,6 +7343,7 @@ lurry
 lurs
 lurve
 lurves
+lusaka
 luscious
 lusciously
 lusciousness
@@ -7471,6 +7500,7 @@ luxating
 luxation
 luxations
 luxe
+luxembourg
 luxes
 luxmeter
 luxmeters

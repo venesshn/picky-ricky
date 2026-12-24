@@ -1057,6 +1057,7 @@ odeum
 odeums
 odic
 odiferous
+odin
 odious
 odiously
 odiousness
@@ -1168,6 +1169,7 @@ odyles
 odylism
 odylisms
 odyls
+odysseus
 odyssey
 odysseys
 odzooks
@@ -1192,6 +1194,7 @@ oedematous
 oedipal
 oedipally
 oedipean
+oedipus
 oedometer
 oedometers
 oeillade
@@ -1576,6 +1579,7 @@ oldens
 older
 oldest
 oldfangled
+oldfashioned
 oldie
 oldies
 oldish
@@ -1793,6 +1797,7 @@ olympics
 om
 omadhaun
 omadhauns
+oman
 omasa
 omasal
 omasum
@@ -2067,6 +2072,7 @@ oners
 onery
 ones
 oneself
+onesie
 onetime
 oneyer
 oneyers
@@ -3397,6 +3403,7 @@ orinasally
 orinasals
 oriole
 orioles
+orion
 orisha
 orishas
 orismological
@@ -3543,6 +3550,7 @@ orpharion
 orpharions
 orpheoreon
 orpheoreons
+orpheus
 orphic
 orphical
 orphically
@@ -3840,6 +3848,8 @@ osiered
 osieries
 osiers
 osiery
+osiris
+oslo
 osmate
 osmates
 osmatic
@@ -4122,6 +4132,7 @@ otalgy
 otaries
 otarine
 otary
+othello
 other
 othergates
 otherguess
@@ -4190,8 +4201,10 @@ ottava
 ottavas
 ottavino
 ottavinos
+ottawa
 otter
 ottered
+otterhound
 ottering
 otters
 otto
@@ -6047,6 +6060,7 @@ ovally
 ovalness
 ovalnesses
 ovals
+ovaltine
 ovarial
 ovarian
 ovariectomies

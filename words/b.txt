@@ -110,6 +110,7 @@ babus
 babushka
 babushkas
 baby
+babybel
 babydoll
 babydolls
 babyfood
@@ -160,6 +161,7 @@ bacchian
 bacchic
 bacchii
 bacchius
+bacchus
 baccies
 bacciferous
 bacciform
@@ -173,6 +175,7 @@ bacha
 bacharach
 bacharachs
 bachas
+bachata
 bachcha
 bachchas
 bached
@@ -763,6 +766,7 @@ baggit
 baggits
 baggy
 bagh
+baghdad
 baghouse
 baghouses
 baghs
@@ -804,6 +808,8 @@ bahada
 bahadas
 bahadur
 bahadurs
+bahamas
+bahrain
 baht
 bahts
 bahu
@@ -922,6 +928,7 @@ bakestone
 bakestones
 bakeware
 bakewares
+bakewell
 bakgat
 bakhshish
 bakhshished
@@ -945,6 +952,7 @@ bakshish
 bakshished
 bakshishes
 bakshishing
+baku
 bal
 balaclava
 balaclavas
@@ -1291,6 +1299,7 @@ balustrades
 balzarine
 balzarines
 bam
+bamako
 bambi
 bambini
 bambino
@@ -1502,6 +1511,7 @@ banging
 bangkok
 bangkoks
 bangladesh
+bangladeshi
 bangle
 bangled
 bangles
@@ -1710,6 +1720,7 @@ barathrums
 baraza
 barazas
 barb
+barbados
 barbal
 barbaresque
 barbarian
@@ -1987,6 +1998,7 @@ barmaids
 barman
 barmbrack
 barmbracks
+barmcake
 barmen
 barmie
 barmier
@@ -2544,6 +2556,7 @@ basted
 baster
 basters
 bastes
+bastet
 basti
 bastide
 bastides
@@ -4161,6 +4174,7 @@ beignes
 beignet
 beignets
 beigy
+beijing
 bein
 being
 beingless
@@ -4170,6 +4184,7 @@ beings
 beinked
 beinness
 beinnesses
+beirut
 bejabbers
 bejabers
 bejade
@@ -4240,6 +4255,8 @@ belamoures
 belamy
 belar
 belars
+belarus
+belarusian
 belate
 belated
 belatedly
@@ -4285,6 +4302,7 @@ belees
 belemnite
 belemnites
 belemnoid
+belfast
 belfried
 belfries
 belfry
@@ -4292,7 +4310,9 @@ belga
 belgard
 belgards
 belgas
+belgian
 belgium
+belgrade
 belie
 belied
 belief
@@ -4328,6 +4348,7 @@ belittles
 belittling
 belittlingly
 belive
+belize
 bell
 belladonna
 belladonnas
@@ -4386,6 +4407,7 @@ belligerently
 belligerents
 belling
 bellings
+bellini
 bellman
 bellmen
 bellock
@@ -4698,6 +4720,7 @@ benevolently
 benevolentness
 benevolentnesses
 benga
+bengali
 bengaline
 bengalines
 bengas
@@ -4729,6 +4752,7 @@ benignest
 benignities
 benignity
 benignly
+benin
 benis
 beniseed
 beniseeds
@@ -4840,6 +4864,7 @@ benzylic
 benzylidine
 benzylidines
 benzyls
+beowulf
 bepaint
 bepainted
 bepainting
@@ -5023,6 +5048,7 @@ bermes
 berming
 berms
 bermudas
+bern
 bernicle
 bernicles
 berob
@@ -5371,6 +5397,7 @@ bestiary
 bestick
 besticking
 besticks
+bestie
 bestill
 bestilled
 bestilling
@@ -5471,6 +5498,7 @@ beteemes
 beteeming
 beteems
 betel
+betelgeuse
 betelnut
 betelnuts
 betels
@@ -5748,10 +5776,12 @@ bezzant
 bezzants
 bezzazz
 bezzazzes
+bezzie
 bezzle
 bezzled
 bezzles
 bezzling
+bff
 bhagee
 bhagees
 bhai
@@ -5773,7 +5803,9 @@ bhangras
 bhangs
 bharal
 bharals
+bharatanatyam
 bhat
+bhatura
 bhavan
 bhavans
 bhawan
@@ -5806,6 +5838,7 @@ bhoots
 bhuna
 bhunas
 bhut
+bhutan
 bhuts
 bi
 biacetyl
@@ -5980,6 +6013,7 @@ bichir
 bichirs
 bichloride
 bichlorides
+bichon
 bichord
 bichromate
 bichromated
@@ -8283,6 +8317,7 @@ blobbier
 blobbiest
 blobbing
 blobby
+blobfish
 blobs
 bloc
 block
@@ -8376,6 +8411,7 @@ blondenesses
 blonder
 blondes
 blondest
+blondie
 blondine
 blondined
 blondines
@@ -8884,6 +8920,7 @@ blutwurst
 blutwursts
 blype
 blypes
+bmx
 bo
 boa
 boab
@@ -9257,6 +9294,7 @@ bogoak
 bogoaks
 bogong
 bogongs
+bogota
 bogs
 bogtrotter
 bogtrotters
@@ -10261,6 +10299,8 @@ boskiness
 boskinesses
 bosks
 bosky
+bosnia
+bosnian
 bosom
 bosomed
 bosomier
@@ -10392,6 +10432,7 @@ botryose
 botrytis
 botrytises
 bots
+botswana
 bott
 bottarga
 bottargas
@@ -10632,6 +10673,7 @@ bourree
 bourrees
 bourride
 bourrides
+boursault
 bourse
 bourses
 boursier
@@ -10684,6 +10726,7 @@ bovinely
 bovines
 bovinities
 bovinity
+bovril
 bovver
 bovvers
 bow
@@ -11326,6 +11369,7 @@ brasiers
 brasil
 brasilein
 brasileins
+brasilia
 brasilin
 brasilins
 brasils
@@ -11492,6 +11536,7 @@ braziery
 brazil
 brazilein
 brazileins
+brazilian
 brazilin
 brazilins
 brazils
@@ -11509,6 +11554,7 @@ breadbasket
 breadbaskets
 breadberries
 breadberry
+breadbin
 breadboard
 breadboarded
 breadboarding
@@ -11963,6 +12009,7 @@ bridgehead
 bridgeheads
 bridgeless
 bridges
+bridgetown
 bridgework
 bridgeworks
 bridging
@@ -12200,6 +12247,7 @@ bristols
 brisure
 brisures
 brit
+britain
 britannia
 britannias
 britches
@@ -12763,6 +12811,7 @@ bruncher
 brunchers
 brunches
 brunching
+brunei
 brunet
 brunets
 brunette
@@ -12869,6 +12918,7 @@ brutishnesses
 brutism
 brutisms
 bruts
+bruv
 brux
 bruxed
 bruxes
@@ -12961,6 +13011,7 @@ bucellas
 bucellases
 bucentaur
 bucentaurs
+bucharest
 buchu
 buchus
 buck
@@ -13063,6 +13114,7 @@ bucolically
 bucolics
 bud
 buda
+budapest
 budas
 budded
 budder
@@ -13287,6 +13339,8 @@ bulbousnesses
 bulbs
 bulbul
 bulbuls
+bulgaria
+bulgarian
 bulge
 bulged
 bulger
@@ -13966,6 +14020,8 @@ burlinesses
 burling
 burls
 burly
+burma
+burmese
 burn
 burnable
 burnables
@@ -14025,6 +14081,7 @@ burramundi
 burramundis
 burramys
 burramyses
+burrata
 burrawang
 burrawangs
 burred
@@ -14096,6 +14153,7 @@ burthens
 burthensome
 burton
 burtons
+burundi
 burweed
 burweeds
 bury

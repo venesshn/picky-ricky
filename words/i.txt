@@ -40,6 +40,7 @@ ibrik
 ibriks
 ibuprofen
 ibuprofens
+icarus
 ice
 iceball
 iceballs
@@ -62,6 +63,7 @@ icebreaking
 icecap
 icecapped
 icecaps
+icecream
 iced
 icefall
 icefalls
@@ -72,6 +74,7 @@ icehouses
 icekhana
 icekhanas
 iceland
+icelandic
 iceless
 icelike
 icemaker
@@ -252,6 +255,7 @@ icosahedrons
 icosandrian
 icosandrous
 icositetrahedra
+ict
 ictal
 icteric
 icterical
@@ -548,6 +552,7 @@ igapo
 igapos
 igarape
 igarapes
+igbo
 igg
 igged
 igging
@@ -3999,6 +4004,7 @@ indomitableness
 indomitablenesses
 indomitably
 indonesia
+indonesian
 indoor
 indoors
 indophenol
@@ -5435,6 +5441,7 @@ inland
 inlander
 inlanders
 inlands
+inlaw
 inlay
 inlayer
 inlayers
@@ -8343,6 +8350,7 @@ intwist
 intwisted
 intwisting
 intwists
+inuit
 inukshuit
 inukshuk
 inukshuks
@@ -8908,7 +8916,9 @@ iracundulous
 irade
 irades
 iran
+iranian
 iraq
+iraqi
 irascibilities
 irascibility
 irascible
@@ -9421,7 +9431,9 @@ ish
 ishes
 isinglass
 isinglasses
+isis
 isit
+islamabad
 island
 islanded
 islander
@@ -9843,6 +9855,7 @@ isozymic
 ispaghula
 ispaghulas
 israel
+israeli
 issei
 isseis
 issuable
@@ -9977,6 +9990,8 @@ itineration
 itinerations
 its
 itself
+itsy
+itty
 iure
 ivermectin
 ivermectins
