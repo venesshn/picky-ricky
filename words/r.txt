@@ -148,6 +148,7 @@ raceway
 raceways
 rach
 rache
+rachel
 raches
 rachet
 racheted
@@ -901,6 +902,7 @@ rakshases
 raku
 rakus
 rale
+raleigh
 rales
 rallentandi
 rallentando
@@ -927,6 +929,7 @@ ralphing
 ralphs
 ram
 ramada
+ramadan
 ramadas
 ramakin
 ramakins
@@ -1914,6 +1917,7 @@ raylet
 raylets
 raylike
 rayling
+raymond
 rayne
 raynes
 rayon
@@ -2647,6 +2651,7 @@ rebbes
 rebbetzin
 rebbetzins
 rebec
+rebecca
 rebeck
 rebecks
 rebecs
@@ -5525,6 +5530,7 @@ regiminal
 regina
 reginae
 reginal
+reginald
 reginas
 region
 regional
@@ -6869,6 +6875,7 @@ remble
 rembled
 rembles
 rembling
+rembrandt
 remead
 remeaded
 remeading
@@ -7263,6 +7270,7 @@ renature
 renatured
 renatures
 renaturing
+renault
 renay
 renayed
 renaying
@@ -10394,6 +10402,7 @@ retype
 retyped
 retypes
 retyping
+reuben
 reunification
 reunifications
 reunified
@@ -11350,6 +11359,8 @@ rhodanize
 rhodanized
 rhodanizes
 rhodanizing
+rhode
+rhodes
 rhodic
 rhodie
 rhodies
@@ -11644,6 +11655,7 @@ ricers
 rices
 ricey
 rich
+richard
 riched
 richen
 richened
@@ -11656,6 +11668,7 @@ richesses
 richest
 riching
 richly
+richmond
 richness
 richnesses
 richt
@@ -11710,6 +11723,7 @@ rickstand
 rickstands
 rickstick
 ricksticks
+ricky
 rickyard
 rickyards
 ricochet
@@ -11884,6 +11898,7 @@ rigatoni
 rigatonis
 rigaudon
 rigaudons
+rigel
 rigg
 riggald
 riggalds
@@ -12225,6 +12240,7 @@ ripienos
 riping
 ripoff
 ripoffs
+ripon
 ripost
 riposte
 riposted
@@ -12329,6 +12345,7 @@ ristras
 risus
 risuses
 rit
+rita
 ritard
 ritardando
 ritardandos
@@ -12612,6 +12629,7 @@ robe
 robed
 roberdsman
 roberdsmen
+robert
 robertsman
 robertsmen
 robes
@@ -12669,6 +12687,7 @@ rocailles
 rocambole
 rocamboles
 roch
+rochdale
 roches
 rochet
 rochets
@@ -12698,6 +12717,8 @@ rocketing
 rocketries
 rocketry
 rockets
+rockface
+rockfaces
 rockfall
 rockfalls
 rockfish
@@ -12776,6 +12797,7 @@ rodless
 rodlike
 rodman
 rodmen
+rodney
 rodomontade
 rodomontaded
 rodomontader
@@ -12907,6 +12929,7 @@ rolamite
 rolamites
 role
 roles
+rolex
 rolf
 rolfed
 rolfer
@@ -13053,6 +13076,8 @@ rompishness
 rompishnesses
 romps
 roms
+ron
+ronald
 roncador
 roncadors
 rondache
@@ -13225,6 +13250,7 @@ roosed
 rooser
 roosers
 rooses
+roosevelt
 roosing
 roost
 roosted
@@ -13352,6 +13378,7 @@ rosaker
 rosakers
 rosalia
 rosalias
+rosalind
 rosanilin
 rosaniline
 rosanilines
@@ -13411,6 +13438,7 @@ roset
 roseted
 roseting
 rosets
+rosetta
 rosette
 rosetted
 rosettes
@@ -13424,6 +13452,7 @@ rosewood
 rosewoods
 roshi
 roshis
+rosie
 rosied
 rosier
 rosiere
@@ -13461,6 +13490,7 @@ rosolio
 rosolios
 rosser
 rossers
+rossini
 rost
 rosted
 rostella
@@ -13542,6 +13572,7 @@ rotgrasses
 rotgut
 rotguts
 rother
+rotherham
 rothers
 roti
 rotifer
@@ -13765,6 +13796,8 @@ roundlets
 roundly
 roundness
 roundnesses
+roundoff
+roundoffs
 rounds
 roundsman
 roundsmen
@@ -13928,6 +13961,8 @@ rowth
 rowths
 rowting
 rowts
+roxanne
+roy
 royal
 royalet
 royalets
@@ -14099,6 +14134,7 @@ rubiginose
 rubiginous
 rubigo
 rubigos
+rubik
 rubin
 rubine
 rubineous
@@ -14224,6 +14260,7 @@ rudimentarinesses
 rudimentary
 rudiments
 rudish
+rudolph
 ruds
 rue
 rued
@@ -14580,6 +14617,7 @@ runway
 runways
 rupee
 rupees
+rupert
 rupestrian
 rupia
 rupiah
@@ -14658,6 +14696,7 @@ rusma
 rusmas
 russe
 russel
+russell
 russels
 russet
 russeted
@@ -14786,6 +14825,7 @@ rwanda
 rya
 ryal
 ryals
+ryan
 ryas
 rybat
 rybats

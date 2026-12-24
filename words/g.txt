@@ -65,6 +65,7 @@ gabnashes
 gabon
 gaboon
 gaboons
+gabriel
 gabs
 gaby
 gad
@@ -185,6 +186,7 @@ gaids
 gaieties
 gaiety
 gaijin
+gail
 gaillard
 gaillarde
 gaillardia
@@ -354,6 +356,7 @@ galettes
 galician
 galilee
 galilees
+galileo
 galimatias
 galimatiases
 galingale
@@ -639,6 +642,7 @@ galvanotropism
 galvanotropisms
 galvo
 galvos
+galway
 galyac
 galyacs
 galyak
@@ -715,6 +719,8 @@ gambs
 gambusia
 gambusias
 game
+gameboy
+gameboys
 gamebreaker
 gamebreakers
 gamecock
@@ -860,6 +866,7 @@ gandering
 ganderism
 ganderisms
 ganders
+gandhi
 gandy
 gane
 ganef
@@ -883,6 +890,7 @@ gangbustings
 ganged
 ganger
 gangers
+ganges
 ganging
 gangings
 gangland
@@ -1096,6 +1104,7 @@ gardyloos
 gare
 garefowl
 garefowls
+gareth
 garfish
 garfishes
 garganey
@@ -1273,6 +1282,7 @@ garvie
 garvies
 garvock
 garvocks
+gary
 gas
 gasahol
 gasahols
@@ -1594,6 +1604,7 @@ gaugers
 gauges
 gauging
 gaugings
+gauguin
 gauje
 gaujes
 gauleiter
@@ -1677,6 +1688,7 @@ gavels
 gavial
 gavialoid
 gavials
+gavin
 gavot
 gavots
 gavotte
@@ -1832,6 +1844,8 @@ gearless
 gears
 gearshift
 gearshifts
+gearstick
+gearsticks
 gearwheel
 gearwheels
 geason
@@ -2519,6 +2533,7 @@ geodynamicists
 geodynamics
 geofact
 geofacts
+geoffrey
 geogenies
 geogeny
 geognoses
@@ -2657,6 +2672,7 @@ geoponics
 geopressured
 geoprobe
 geoprobes
+george
 georgette
 georgettes
 georgia
@@ -2721,6 +2737,7 @@ geotropisms
 ger
 gerah
 gerahs
+gerald
 geraniaceous
 geranial
 geranials
@@ -2867,6 +2884,7 @@ gerrymanders
 gers
 gert
 gertcha
+gertrude
 gerund
 gerundial
 gerundival
@@ -2971,6 +2989,7 @@ geyserites
 geysers
 ghana
 ghanaian
+ghandi
 gharial
 gharials
 gharri
@@ -3162,6 +3181,7 @@ giddy
 giddyap
 giddying
 giddyup
+gideon
 gidgee
 gidgees
 gidjee
@@ -3296,6 +3316,7 @@ gillet
 gillets
 gillflirt
 gillflirts
+gillian
 gillie
 gillied
 gillies
@@ -4055,6 +4076,7 @@ glendoveers
 glengarries
 glengarry
 glenlike
+glenn
 glenoid
 glenoidal
 glenoids
@@ -4974,6 +4996,7 @@ gobos
 gobs
 gobshite
 gobshites
+gobsmack
 gobsmacked
 gobstopper
 gobstoppers
@@ -5618,6 +5641,7 @@ gorcrow
 gorcrows
 gordita
 gorditas
+gordon
 gore
 gored
 gorehound
@@ -5987,6 +6011,8 @@ goyles
 goys
 gozzan
 gozzans
+gp
+gps
 graal
 graals
 grab
@@ -6237,6 +6263,8 @@ grammatologists
 grammatology
 gramme
 grammes
+grammy
+grammys
 gramoche
 gramoches
 gramophone
@@ -6999,6 +7027,7 @@ greenishness
 greenishnesses
 greenkeeper
 greenkeepers
+greenland
 greenlet
 greenlets
 greenlight
@@ -7073,6 +7102,7 @@ greetings
 greets
 greffier
 greffiers
+greg
 gregale
 gregales
 gregarian
@@ -7087,6 +7117,7 @@ gregariousness
 gregariousnesses
 gregatim
 grege
+greggs
 grego
 gregos
 greige
@@ -7141,6 +7172,7 @@ gressing
 gressings
 gressorial
 gressorious
+gretel
 greve
 greves
 grevillea
@@ -7331,6 +7363,7 @@ grimness
 grimnesses
 grimoire
 grimoires
+grimsby
 grimy
 grin
 grinch
@@ -7555,6 +7588,7 @@ groomings
 grooms
 groomsman
 groomsmen
+groot
 groove
 grooved
 grooveless
@@ -8018,6 +8052,7 @@ guaiacum
 guaiacums
 guaiocum
 guaiocums
+guam
 guan
 guana
 guanabana
@@ -8132,6 +8167,7 @@ gubernators
 guberniya
 guberniyas
 gubs
+gucci
 guck
 guckier
 guckiest
@@ -8328,6 +8364,7 @@ guimps
 guinea
 guineas
 guinevere
+guinness
 guipure
 guipures
 guiro
@@ -8639,6 +8676,8 @@ gurgoyle
 gurgoyles
 gurjun
 gurjuns
+gurkha
+gurkhas
 gurl
 gurled
 gurlet
@@ -8844,6 +8883,7 @@ gweduc
 gweduck
 gweducks
 gweducs
+gwen
 gwine
 gwiniad
 gwiniads

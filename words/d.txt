@@ -285,6 +285,7 @@ dakoities
 dakoitis
 dakoits
 dakoity
+dakota
 daks
 dal
 dalapon
@@ -305,6 +306,7 @@ dalgyte
 dalgytes
 dali
 dalis
+dallas
 dalle
 dalles
 dalliance
@@ -563,6 +565,7 @@ danglingly
 danglings
 dangly
 dangs
+daniel
 danio
 danios
 danish
@@ -585,6 +588,7 @@ danseurs
 danseuse
 danseuses
 dant
+dante
 danted
 danthonia
 danthonias
@@ -594,6 +598,7 @@ dantoned
 dantoning
 dantons
 dants
+danube
 dap
 daphne
 daphnes
@@ -703,6 +708,7 @@ darlingly
 darlingness
 darlingnesses
 darlings
+darlington
 darn
 darnation
 darnations
@@ -751,6 +757,7 @@ dartboards
 darted
 darter
 darters
+darth
 darting
 dartingly
 dartitis
@@ -763,6 +770,7 @@ dartre
 dartres
 dartrous
 darts
+darwin
 darzi
 darzis
 das
@@ -950,12 +958,14 @@ dautie
 dauties
 dauting
 dauts
+dave
 daven
 davened
 davening
 davenport
 davenports
 davens
+david
 davidia
 davidias
 davies
@@ -1487,6 +1497,7 @@ deboners
 debones
 deboning
 debonnaire
+deborah
 debosh
 deboshed
 deboshes
@@ -1560,6 +1571,7 @@ debusing
 debussed
 debusses
 debussing
+debussy
 debut
 debutant
 debutante
@@ -1570,6 +1582,7 @@ debuting
 debuts
 debye
 debyes
+dec
 decachord
 decachords
 decad
@@ -3575,6 +3588,7 @@ delation
 delations
 delator
 delators
+delaware
 delay
 delayable
 delayed
@@ -3715,6 +3729,7 @@ delighting
 delightless
 delights
 delightsome
+delilah
 delime
 delimed
 delimes
@@ -4556,6 +4571,7 @@ denims
 denis
 denisation
 denisations
+denise
 denitrate
 denitrated
 denitrates
@@ -4585,6 +4601,7 @@ denned
 dennet
 dennets
 denning
+dennis
 denominable
 denominal
 denominate
@@ -4755,6 +4772,7 @@ denunciative
 denunciator
 denunciators
 denunciatory
+denver
 deny
 denying
 denyingly
@@ -5371,6 +5389,7 @@ deregulations
 deregulator
 deregulators
 deregulatory
+derek
 derelict
 dereliction
 derelictions
@@ -5548,6 +5567,7 @@ derv
 dervish
 dervishes
 dervs
+derwent
 desacralisation
 desacralise
 desacralised
@@ -5665,6 +5685,7 @@ descrives
 descriving
 descry
 descrying
+desdemona
 desecrate
 desecrated
 desecrater
@@ -6478,6 +6499,7 @@ detritions
 detritovore
 detritovores
 detritus
+detroit
 detrude
 detruded
 detrudes
@@ -7838,6 +7860,7 @@ dieffenbachias
 diegeses
 diegesis
 diegetic
+diego
 diehard
 diehards
 dieing
@@ -8667,6 +8690,7 @@ dioptric
 dioptrical
 dioptrically
 dioptrics
+dior
 diorama
 dioramas
 dioramic
@@ -12327,6 +12351,7 @@ divviest
 divvy
 divvying
 divying
+diwali
 diwan
 diwans
 dixi
@@ -12377,6 +12402,7 @@ djinni
 djinns
 djinny
 djins
+dna
 do
 doab
 doable
@@ -13104,6 +13130,7 @@ domineers
 dominees
 domines
 doming
+dominic
 dominica
 dominical
 dominick
@@ -13128,6 +13155,7 @@ don
 dona
 donah
 donahs
+donald
 donaries
 donary
 donas
@@ -13149,6 +13177,7 @@ donator
 donatories
 donators
 donatory
+doncaster
 donder
 dondered
 dondering
@@ -13503,6 +13532,7 @@ dornock
 dornocks
 doronicum
 doronicums
+dorothy
 dorp
 dorper
 dorpers
@@ -13727,6 +13757,7 @@ douching
 doucine
 doucines
 doucs
+doug
 dough
 doughball
 doughballs
@@ -13755,6 +13786,7 @@ doughtiness
 doughtinesses
 doughty
 doughy
+douglas
 douk
 douked
 douking
@@ -13788,6 +13820,7 @@ dourines
 dourly
 dourness
 dournesses
+douro
 douroucouli
 douroucoulis
 douse
@@ -15649,6 +15682,7 @@ dumpy
 dun
 dunam
 dunams
+duncan
 dunce
 duncedom
 duncedoms
@@ -15663,6 +15697,7 @@ dunching
 duncical
 duncish
 duncishly
+dundee
 dunder
 dunderfunk
 dunderfunks
@@ -15855,6 +15890,7 @@ durableness
 durablenesses
 durables
 durably
+duracell
 dural
 durals
 duralumin
@@ -15893,6 +15929,7 @@ durgans
 durgier
 durgiest
 durgy
+durham
 durian
 durians
 duricrust
@@ -16037,6 +16074,8 @@ duyker
 duykers
 dvandva
 dvandvas
+dvd
+dvds
 dvornik
 dvorniks
 dwaal
@@ -16148,6 +16187,7 @@ dykiest
 dyking
 dykon
 dykons
+dylan
 dynameter
 dynameters
 dynamic
@@ -16295,6 +16335,7 @@ dysodiles
 dysodils
 dysodyle
 dysodyles
+dyson
 dyspareunia
 dyspareunias
 dyspathetic

@@ -1027,6 +1027,7 @@ baldrick
 baldricks
 baldrics
 balds
+baldur
 baldy
 bale
 balection
@@ -1043,6 +1044,7 @@ balefulnesses
 baler
 balers
 bales
+bali
 balibuntal
 balibuntals
 baling
@@ -1285,6 +1287,7 @@ balthazar
 balthazars
 balti
 baltic
+baltimore
 baltis
 balu
 balun
@@ -1515,6 +1518,7 @@ bangladeshi
 bangle
 bangled
 bangles
+bangor
 bangs
 bangsring
 bangsrings
@@ -1628,6 +1632,7 @@ banquetings
 banquets
 banquette
 banquettes
+banquo
 bans
 bansela
 banselas
@@ -1702,6 +1707,7 @@ baptizing
 bapu
 bapus
 bar
+barabbas
 baracan
 baracans
 barachois
@@ -1722,6 +1728,7 @@ barazas
 barb
 barbados
 barbal
+barbara
 barbaresque
 barbarian
 barbarianism
@@ -1749,6 +1756,7 @@ barbarous
 barbarously
 barbarousness
 barbarousnesses
+barbary
 barbasco
 barbascoes
 barbascos
@@ -2035,6 +2043,7 @@ barnlike
 barns
 barnsbreaking
 barnsbreakings
+barnsley
 barnstorm
 barnstormed
 barnstormer
@@ -2256,6 +2265,7 @@ barry
 bars
 barstool
 barstools
+bart
 bartend
 bartended
 bartender
@@ -2776,6 +2786,7 @@ battels
 battement
 battements
 batten
+battenberg
 battened
 battener
 batteners
@@ -3007,6 +3018,7 @@ bazouki
 bazoukis
 bazzazz
 bazzazzes
+bbc
 bdellium
 bdelliums
 be
@@ -3247,6 +3259,7 @@ beatitudes
 beatless
 beatnik
 beatniks
+beatrice
 beats
 beaty
 beau
@@ -3801,6 +3814,8 @@ beeriest
 beerily
 beeriness
 beerinesses
+beermat
+beermats
 beers
 beery
 bees
@@ -3819,6 +3834,7 @@ beet
 beeted
 beetflies
 beetfly
+beethoven
 beeting
 beetle
 beetlebrain
@@ -4720,6 +4736,7 @@ benevolently
 benevolentness
 benevolentnesses
 benga
+bengal
 bengali
 bengaline
 bengalines
@@ -4791,6 +4808,7 @@ benthoscopes
 benthoses
 bentier
 bentiest
+bentley
 bento
 bentonite
 bentonites
@@ -5047,8 +5065,10 @@ bermed
 bermes
 berming
 berms
+bermuda
 bermudas
 bern
+bernard
 bernicle
 bernicles
 berob
@@ -5517,6 +5537,7 @@ bethesdas
 bethink
 bethinking
 bethinks
+bethlehem
 bethorn
 bethorned
 bethorning
@@ -5656,6 +5677,7 @@ bevels
 bever
 beverage
 beverages
+beverley
 bevers
 bevies
 bevomit
@@ -7127,6 +7149,8 @@ birders
 birdfarm
 birdfarms
 birdfeed
+birdfeeder
+birdfeeders
 birdfeeds
 birdhouse
 birdhouses
@@ -7594,6 +7618,7 @@ blackboy
 blackboys
 blackbuck
 blackbucks
+blackburn
 blackbutt
 blackbutts
 blackcap
@@ -7677,6 +7702,7 @@ blackout
 blackouts
 blackpoll
 blackpolls
+blackpool
 blacks
 blacksmith
 blacksmithing
@@ -8787,6 +8813,7 @@ bluetit
 bluetits
 bluetongue
 bluetongues
+bluetooth
 bluets
 bluette
 bluettes
@@ -8916,10 +8943,12 @@ blusterously
 blusters
 blustery
 blustrous
+blutac
 blutwurst
 blutwursts
 blype
 blypes
+bmw
 bmx
 bo
 boa
@@ -9216,6 +9245,7 @@ bodyworkers
 bodyworks
 boehmite
 boehmites
+boeing
 boep
 boeps
 boerbul
@@ -9451,6 +9481,7 @@ bolloxing
 bolls
 bollworm
 bollworms
+bollywood
 bolo
 bologna
 bolognas
@@ -9502,6 +9533,7 @@ bolting
 boltings
 boltless
 boltlike
+bolton
 boltonia
 boltonias
 boltrope
@@ -9601,6 +9633,7 @@ bonamiases
 bonamiasis
 bonanza
 bonanzas
+bonaparte
 bonassus
 bonassuses
 bonasus
@@ -10195,6 +10228,7 @@ boringly
 boringness
 boringnesses
 borings
+boris
 bork
 borked
 borking
@@ -10207,6 +10241,7 @@ borms
 born
 borna
 borne
+borneo
 borneol
 borneols
 bornite
@@ -10505,6 +10540,8 @@ bouclees
 boucles
 bouderie
 bouderies
+boudica
+boudicca
 boudin
 boudins
 boudoir
@@ -10667,6 +10704,7 @@ bourlaw
 bourlaws
 bourn
 bourne
+bournemouth
 bournes
 bourns
 bourree
@@ -11077,6 +11115,8 @@ bradawl
 bradawls
 bradded
 bradding
+bradford
+bradley
 bradoon
 bradoons
 brads
@@ -11092,6 +11132,8 @@ bradypeptics
 bradyseism
 bradyseisms
 brae
+braeburn
+braeburns
 braeheid
 braeheids
 braes
@@ -11134,6 +11176,7 @@ brahminisms
 brahminist
 brahminists
 brahmins
+brahms
 braid
 braide
 braided
@@ -11250,6 +11293,8 @@ bramblings
 brambly
 brame
 brames
+bramley
+bramleys
 bran
 brancard
 brancards
@@ -11573,6 +11618,7 @@ breadheads
 breadier
 breadiest
 breading
+breadknife
 breadless
 breadline
 breadlines
@@ -11826,6 +11872,7 @@ breme
 bremsstrahlung
 bremsstrahlungs
 bren
+brenda
 brenne
 brennes
 brenning
@@ -11904,6 +11951,7 @@ brey
 breyed
 breying
 breys
+brian
 briar
 briard
 briards
@@ -12009,6 +12057,7 @@ bridgehead
 bridgeheads
 bridgeless
 bridges
+bridget
 bridgetown
 bridgework
 bridgeworks
@@ -12086,6 +12135,7 @@ brightish
 brightly
 brightness
 brightnesses
+brighton
 brights
 brightsome
 brightwork
@@ -12750,6 +12800,7 @@ browsy
 brr
 brrr
 bru
+bruce
 brucella
 brucellae
 brucellas
@@ -12812,6 +12863,7 @@ brunchers
 brunches
 brunching
 brunei
+brunel
 brunet
 brunets
 brunette
@@ -12918,6 +12970,7 @@ brutishnesses
 brutism
 brutisms
 bruts
+brutus
 bruv
 brux
 bruxed
@@ -13121,6 +13174,9 @@ budder
 budders
 buddha
 buddhas
+buddhism
+buddhist
+buddhists
 buddied
 buddier
 buddies
@@ -13843,6 +13899,7 @@ buran
 burans
 buras
 burb
+burberry
 burble
 burbled
 burbler
@@ -14053,6 +14110,7 @@ burnishing
 burnishings
 burnishment
 burnishments
+burnley
 burnoose
 burnoosed
 burnooses
@@ -14548,6 +14606,7 @@ buxomest
 buxomly
 buxomness
 buxomnesses
+buxton
 buy
 buyable
 buyables
@@ -14662,6 +14721,7 @@ byrnie
 byrnies
 byroad
 byroads
+byron
 byroom
 byrooms
 bys

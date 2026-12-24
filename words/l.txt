@@ -360,6 +360,7 @@ lacunosity
 lacustrine
 lacy
 lad
+lada
 ladanum
 ladanums
 ladder
@@ -626,6 +627,7 @@ lakins
 lakish
 laksa
 laksas
+lakshmi
 laky
 lalang
 lalangs
@@ -907,6 +909,7 @@ lanas
 lanate
 lanated
 lancashire
+lancaster
 lance
 lanced
 lancegay
@@ -1220,6 +1223,7 @@ lanugos
 lanx
 lanyard
 lanyards
+lanzarote
 lanzknecht
 lanzknechts
 lao
@@ -1327,6 +1331,7 @@ lapwork
 lapworks
 laquearia
 lar
+lara
 larboard
 larboards
 larcener
@@ -1905,6 +1910,8 @@ laureling
 laurelled
 laurelling
 laurels
+lauren
+laurence
 lauric
 laurustine
 laurustines
@@ -2048,6 +2055,7 @@ lawnmower
 lawnmowers
 lawns
 lawny
+lawrence
 lawrencium
 lawrenciums
 laws
@@ -2137,6 +2145,7 @@ lazarettes
 lazaretto
 lazarettos
 lazars
+lazarus
 laze
 lazed
 lazes
@@ -2271,6 +2280,7 @@ leaguering
 leaguers
 leagues
 leaguing
+leah
 leak
 leakage
 leakages
@@ -2532,6 +2542,7 @@ leeches
 leeching
 leechlike
 leed
+leeds
 leeing
 leek
 leeks
@@ -2822,6 +2833,7 @@ leidger
 leidgers
 leiger
 leigers
+leila
 leiomyoma
 leiomyomas
 leiomyomata
@@ -2941,6 +2953,7 @@ lemurlike
 lemuroid
 lemuroids
 lemurs
+lena
 lend
 lendable
 lender
@@ -2987,6 +3000,7 @@ lenified
 lenifies
 lenify
 lenifying
+lenin
 lenis
 lenite
 lenited
@@ -2999,6 +3013,8 @@ lenitive
 lenitively
 lenitives
 lenity
+lennon
+lenny
 leno
 lenocinium
 lenociniums
@@ -3050,6 +3066,9 @@ lentos
 lentous
 lenvoy
 lenvoys
+leo
+leon
+leonard
 leonberger
 leone
 leones
@@ -3453,6 +3472,7 @@ leverets
 levering
 levers
 leves
+levi
 leviable
 leviathan
 leviathans
@@ -3572,6 +3592,7 @@ lexigraphies
 lexigraphy
 lexis
 lexises
+lexus
 ley
 leylandi
 leylandii
@@ -3601,6 +3622,7 @@ liaises
 liaising
 liaison
 liaisons
+liam
 liana
 lianas
 liane
@@ -3828,6 +3850,7 @@ lichenose
 lichenous
 lichens
 liches
+lichfield
 lichgate
 lichgates
 lichi
@@ -3950,6 +3973,8 @@ lifeguards
 lifehack
 lifehacks
 lifehold
+lifejacket
+lifejackets
 lifeless
 lifelessly
 lifelessness
@@ -3984,6 +4009,7 @@ lifework
 lifeworks
 lifeworld
 lifeworlds
+liffey
 lift
 liftable
 liftback
@@ -4402,6 +4428,7 @@ limpkins
 limply
 limpness
 limpnesses
+limpopo
 limps
 limpsey
 limpsier
@@ -4429,6 +4456,7 @@ linchet
 linchets
 linchpin
 linchpins
+lincoln
 lincomycin
 lincomycins
 lincrusta
@@ -4438,11 +4466,13 @@ linctures
 linctus
 linctuses
 lind
+linda
 lindane
 lindanes
 linden
 lindens
 lindies
+lindisfarne
 linds
 lindworm
 lindworms
@@ -4943,6 +4973,7 @@ lirks
 lirot
 liroth
 lis
+lisa
 lisbon
 lisente
 lisk
@@ -5009,6 +5040,7 @@ listlessnesses
 lists
 listserv
 listservs
+liszt
 lit
 litai
 litanies
@@ -5401,6 +5433,7 @@ livingly
 livingness
 livingnesses
 livings
+livingstone
 livor
 livors
 livraison
@@ -5431,6 +5464,7 @@ llanero
 llaneros
 llano
 llanos
+lloyd
 lo
 loach
 loaches
@@ -6021,6 +6055,7 @@ loins
 loipe
 loipen
 loir
+loire
 loirs
 loiter
 loitered
@@ -6035,6 +6070,7 @@ lokes
 loki
 lokshen
 lol
+lola
 loligo
 loligos
 lolium
@@ -6440,8 +6476,10 @@ loriots
 loris
 lorises
 lorn
+lorna
 lornness
 lornnesses
+lorraine
 lorrell
 lorrells
 lorries
@@ -6548,6 +6586,9 @@ louie
 louies
 louing
 louis
+louise
+louisiana
+louisville
 louma
 loumas
 loun
@@ -6944,6 +6985,7 @@ luckpennies
 luckpenny
 lucks
 lucky
+lucozade
 lucrative
 lucratively
 lucrativeness
@@ -6967,6 +7009,7 @@ lucumas
 lucumo
 lucumones
 lucumos
+lucy
 lud
 lude
 luderick
@@ -7220,6 +7263,7 @@ lunchroom
 lunchrooms
 lunchtime
 lunchtimes
+lundy
 lune
 lunes
 lunet
@@ -7482,6 +7526,7 @@ lutist
 lutists
 lutite
 lutites
+luton
 lutten
 lutz
 lutzes
@@ -7576,6 +7621,7 @@ lycra
 lycras
 lyddite
 lyddites
+lydia
 lye
 lyes
 lyfull
@@ -7672,6 +7718,8 @@ lynchpin
 lynchpins
 lyne
 lynes
+lynn
+lynne
 lynx
 lynxes
 lynxlike

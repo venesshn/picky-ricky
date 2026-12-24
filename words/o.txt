@@ -15,6 +15,7 @@ oakers
 oakier
 oakies
 oakiest
+oakland
 oaklike
 oakling
 oaklings
@@ -143,6 +144,7 @@ obelizing
 obelus
 obento
 obentos
+oberon
 obes
 obese
 obesely
@@ -1462,6 +1464,7 @@ ohed
 ohia
 ohias
 ohing
+ohio
 ohm
 ohmage
 ohmages
@@ -1566,6 +1569,7 @@ okeydoke
 okeydokey
 okimono
 okimonos
+oklahoma
 okra
 okras
 okta
@@ -1580,6 +1584,7 @@ older
 oldest
 oldfangled
 oldfashioned
+oldham
 oldie
 oldies
 oldish
@@ -1756,6 +1761,7 @@ olivers
 olives
 olivet
 olivets
+olivia
 olivine
 olivines
 olivinic
@@ -1797,7 +1803,9 @@ olympics
 om
 omadhaun
 omadhauns
+omaha
 oman
+omar
 omasa
 omasal
 omasum
@@ -2501,6 +2509,7 @@ operosities
 operosity
 opes
 opgefok
+ophelia
 ophicalcite
 ophicalcites
 ophicleide
@@ -3154,8 +3163,10 @@ orectic
 orective
 oregano
 oreganos
+oregon
 oreide
 oreides
+oreo
 oreodont
 oreodonts
 oreographic
@@ -3401,6 +3412,7 @@ orillions
 orinasal
 orinasally
 orinasals
+orinoco
 oriole
 orioles
 orion
@@ -3413,6 +3425,8 @@ orison
 orisons
 orixa
 orixas
+orkney
+orlando
 orle
 orleans
 orleanses
@@ -3775,6 +3789,7 @@ ortolans
 orts
 orval
 orvals
+orwell
 oryctologies
 oryctology
 oryx
@@ -4307,6 +4322,7 @@ ours
 ourself
 ourselves
 ous
+ouse
 ousel
 ousels
 oust
@@ -8549,6 +8565,7 @@ owe
 owed
 owelties
 owelty
+owen
 ower
 owerby
 owerloup

@@ -9,6 +9,7 @@ maas
 maases
 maatjes
 mabe
+mabel
 mabela
 mabelas
 mabes
@@ -69,6 +70,7 @@ macassar
 macassars
 macaw
 macaws
+macbeth
 maccabaw
 maccabaws
 maccaboy
@@ -561,6 +563,7 @@ magdalene
 magdalenes
 magdalens
 mage
+magellan
 magenta
 magentas
 mages
@@ -930,6 +933,7 @@ mainbrace
 mainbraces
 maindoor
 maindoors
+maine
 mained
 mainer
 mainest
@@ -1042,6 +1046,7 @@ majolicawares
 major
 majorat
 majorats
+majorca
 majordomo
 majordomos
 majored
@@ -1229,6 +1234,7 @@ malay
 malaysia
 malaysian
 malbec
+malcolm
 malconformation
 malcontent
 malcontented
@@ -1504,6 +1510,7 @@ malvesie
 malvesies
 malvoisie
 malvoisies
+malvolio
 malwa
 malware
 malwares
@@ -1742,6 +1749,7 @@ mandatories
 mandatorily
 mandators
 mandatory
+mandela
 mandi
 mandible
 mandibles
@@ -1794,6 +1802,7 @@ manducating
 manducation
 manducations
 manducatory
+mandy
 mandylion
 mandylions
 mane
@@ -2430,6 +2439,7 @@ marconigraphs
 marconiing
 marconis
 marcs
+marcus
 mard
 mardied
 mardier
@@ -2448,6 +2458,7 @@ mares
 mareschal
 mareschals
 marg
+margaret
 margaric
 margarin
 margarine
@@ -2459,6 +2470,7 @@ margarite
 margarites
 margaritic
 margaritiferous
+margate
 margay
 margays
 marge
@@ -2523,6 +2535,7 @@ mariculturist
 mariculturists
 marid
 marids
+marie
 maries
 marigold
 marigolds
@@ -2534,6 +2547,7 @@ marihuana
 marihuanas
 marijuana
 marijuanas
+marilyn
 marimba
 marimbaphone
 marimbaphones
@@ -2583,6 +2597,7 @@ marivaudage
 marivaudages
 marjoram
 marjorams
+marjorie
 mark
 marka
 markas
@@ -2647,6 +2662,7 @@ marlacious
 marle
 marled
 marles
+marley
 marlier
 marliest
 marlin
@@ -2874,6 +2890,7 @@ martensitic
 martensitically
 martext
 martexts
+martha
 martial
 martialism
 martialisms
@@ -2951,12 +2968,14 @@ marvers
 marvier
 marviest
 marvy
+marx
 marxisant
 mary
 marybud
 marybuds
 maryjane
 maryjanes
+maryland
 marzipan
 marzipans
 mas
@@ -3099,6 +3118,7 @@ masquers
 masques
 mass
 massa
+massachusetts
 massacre
 massacred
 massacrer
@@ -3174,6 +3194,7 @@ masted
 master
 masterate
 masterates
+mastercard
 masterclass
 masterclasses
 masterdom
@@ -3595,6 +3616,7 @@ matterless
 matters
 mattery
 mattes
+matthew
 mattie
 matties
 mattified
@@ -3704,7 +3726,9 @@ maungier
 maungiest
 maungy
 maunna
+maureen
 mauri
+maurice
 mauris
 mauritania
 mauritius
@@ -3902,6 +3926,7 @@ mazarinade
 mazarinades
 mazarine
 mazarines
+mazda
 maze
 mazed
 mazedly
@@ -3941,6 +3966,8 @@ mbaqanga
 mbaqangas
 mbira
 mbiras
+mcdonalds
+mcintosh
 me
 meacock
 meacocks
@@ -4103,6 +4130,7 @@ meboses
 mecamylamine
 mecamylamines
 mecca
+meccano
 meccas
 mechanic
 mechanical
@@ -4549,6 +4577,7 @@ megalosaurian
 megalosaurians
 megalosaurs
 megalosaurus
+megan
 meganewton
 meganewtons
 megaparsec
@@ -4672,6 +4701,7 @@ mekka
 mekkas
 mekometer
 mekometers
+mekong
 mel
 mela
 melaconite
@@ -4704,6 +4734,7 @@ melanges
 melanian
 melanic
 melanics
+melanie
 melanin
 melanins
 melanisation
@@ -4815,6 +4846,7 @@ melisma
 melismas
 melismata
 melismatic
+melissa
 melittin
 melittins
 mell
@@ -5039,6 +5071,7 @@ memorizes
 memorizing
 memory
 memos
+memphis
 mems
 memsahib
 memsahibs
@@ -5307,6 +5340,7 @@ mercaptopurine
 mercaptopurines
 mercat
 mercats
+mercedes
 mercenaries
 mercenarily
 mercenariness
@@ -5421,6 +5455,7 @@ mercurizes
 mercurizing
 mercurous
 mercury
+mercutio
 mercy
 merde
 merdes
@@ -5582,6 +5617,7 @@ mersalyl
 mersalyls
 merse
 merses
+mersey
 mersion
 mersions
 merveilleuse
@@ -6418,6 +6454,7 @@ methoxyflurane
 methoxyfluranes
 methoxyl
 meths
+methuselah
 methyl
 methylal
 methylals
@@ -6673,6 +6710,8 @@ mhorr
 mhorrs
 mhos
 mi
+mia
+miami
 miaou
 miaoued
 miaouing
@@ -6723,9 +6762,12 @@ micelles
 micells
 mich
 michael
+michaela
 michaels
 miche
 miched
+michelangelo
+michelle
 micher
 michers
 miches
@@ -7275,6 +7317,7 @@ microskirts
 microsleep
 microsleeps
 microsmatic
+microsoft
 microsomal
 microsome
 microsomes
@@ -7411,6 +7454,7 @@ middlemost
 middler
 middlers
 middles
+middlesbrough
 middleware
 middlewares
 middleweight
@@ -7651,6 +7695,7 @@ milding
 mildly
 mildness
 mildnesses
+mildred
 milds
 mile
 mileage
@@ -7729,6 +7774,8 @@ milker
 milkers
 milkfish
 milkfishes
+milkfloat
+milkfloats
 milkier
 milkiest
 milkily
@@ -7971,6 +8018,7 @@ milters
 miltier
 miltiest
 milting
+milton
 miltonia
 miltonias
 milts
@@ -7978,6 +8026,7 @@ milty
 miltz
 miltzes
 milvine
+milwaukee
 mim
 mimbar
 mimbars
@@ -8382,10 +8431,12 @@ mink
 minke
 minkes
 minks
+minneapolis
 minneola
 minneolas
 minnesinger
 minnesingers
+minnesota
 minnick
 minnicked
 minnicking
@@ -8497,6 +8548,7 @@ mirador
 miradors
 mirage
 mirages
+miranda
 mirandise
 mirandised
 mirandises
@@ -8515,6 +8567,7 @@ mires
 mirex
 mirexes
 miri
+miriam
 mirier
 miriest
 mirific
@@ -10046,6 +10099,7 @@ missises
 missish
 missishness
 missishnesses
+mississippi
 missive
 missives
 missold
@@ -10057,6 +10111,7 @@ missound
 missounded
 missounding
 missounds
+missouri
 missout
 missouts
 misspace
@@ -10343,6 +10398,7 @@ misyokes
 misyoking
 mitch
 mitched
+mitchell
 mitches
 mitching
 mite
@@ -10504,6 +10560,7 @@ mizzonite
 mizzonites
 mizzy
 mm
+mma
 mna
 mnas
 mneme
@@ -10873,6 +10930,7 @@ moguls
 mohair
 mohairs
 mohalim
+mohammed
 mohawk
 mohawks
 mohel
@@ -11285,6 +11343,7 @@ monergism
 monergisms
 moneron
 monestrous
+monet
 monetarily
 monetarism
 monetarisms
@@ -12021,6 +12080,7 @@ monoxylons
 monoxylous
 monozygotic
 monozygous
+monroe
 monrovia
 mons
 monseigneur
@@ -12059,6 +12119,7 @@ montaging
 montagnard
 montagnards
 montan
+montana
 montane
 montanes
 montant
@@ -12545,6 +12606,8 @@ morling
 morlings
 mormaor
 mormaors
+mormon
+mormons
 morn
 mornay
 mornays
@@ -13045,6 +13108,7 @@ motorways
 motory
 motoscafi
 motoscafo
+motown
 mots
 motser
 motsers
@@ -13388,6 +13452,7 @@ mowdieworts
 mowed
 mower
 mowers
+mowgli
 mowing
 mowings
 mown
@@ -13414,6 +13479,7 @@ moyls
 moys
 moz
 mozambique
+mozart
 moze
 mozed
 mozes
@@ -13731,6 +13797,8 @@ muggings
 muggins
 mugginses
 muggish
+muggle
+muggles
 muggs
 muggur
 muggurs
@@ -13749,6 +13817,7 @@ mugwumpish
 mugwumpism
 mugwumpisms
 mugwumps
+muhammad
 muhlies
 muhly
 muid
@@ -14546,6 +14615,7 @@ muricated
 murices
 murid
 murids
+muriel
 muriform
 murine
 murines
@@ -14834,6 +14904,8 @@ muskroot
 muskroots
 musks
 musky
+muslim
+muslims
 muslin
 muslined
 muslinet
@@ -15236,6 +15308,7 @@ myiasis
 myiophilies
 myiophilous
 myiophily
+mykonos
 mylar
 mylars
 mylodon

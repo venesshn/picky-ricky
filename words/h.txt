@@ -174,6 +174,7 @@ hadjees
 hadjes
 hadji
 hadjis
+hadrian
 hadrome
 hadromes
 hadron
@@ -732,6 +733,7 @@ halidoms
 halids
 halieutic
 halieutics
+halifax
 halimot
 halimote
 halimotes
@@ -984,6 +986,7 @@ hamfattered
 hamfattering
 hamfatters
 haming
+hamish
 hamlet
 hamlets
 hammada
@@ -1035,6 +1038,7 @@ hamperer
 hamperers
 hampering
 hampers
+hampshire
 hampster
 hampsters
 hams
@@ -1122,6 +1126,7 @@ handcuffs
 handed
 handedness
 handednesses
+handel
 hander
 handers
 handfast
@@ -1359,6 +1364,7 @@ hankies
 hanking
 hanks
 hanky
+hannah
 hanoi
 hansa
 hansardise
@@ -1391,6 +1397,7 @@ hantles
 hants
 hanukiah
 hanukiahs
+hanukkah
 hanuman
 hanumans
 hao
@@ -1847,6 +1854,7 @@ harnessing
 harnessless
 harns
 haro
+harold
 haros
 haroset
 haroseth
@@ -1891,6 +1899,9 @@ harried
 harrier
 harriers
 harries
+harriet
+harris
+harrogate
 harrow
 harrowed
 harrower
@@ -1955,6 +1966,7 @@ haruspications
 haruspices
 haruspicies
 haruspicy
+harvard
 harvest
 harvestable
 harvested
@@ -1968,6 +1980,7 @@ harvestmen
 harvests
 harvesttime
 harvesttimes
+harvey
 has
 hasbian
 hasbians
@@ -2268,6 +2281,7 @@ havockers
 havocking
 havocs
 haw
+hawaii
 hawaiian
 hawala
 hawalas
@@ -2288,6 +2302,7 @@ hawked
 hawker
 hawkers
 hawkey
+hawkeye
 hawkeyed
 hawkeys
 hawkie
@@ -2338,10 +2353,12 @@ haybox
 hayboxes
 haycock
 haycocks
+haydn
 hayed
 hayer
 hayers
 hayey
+hayfever
 hayfield
 hayfields
 hayfork
@@ -2354,6 +2371,7 @@ haylage
 haylages
 hayle
 hayles
+hayley
 hayloft
 haylofts
 haymaker
@@ -2933,6 +2951,7 @@ hebraized
 hebraizes
 hebraizing
 hebrew
+hecate
 hecatomb
 hecatombs
 hech
@@ -3025,6 +3044,8 @@ hedgerow
 hedgerows
 hedgers
 hedges
+hedgetrimmer
+hedgetrimmers
 hedgier
 hedgiest
 hedging
@@ -3151,12 +3172,14 @@ heiling
 heils
 heimdall
 heimish
+heineken
 heinie
 heinies
 heinous
 heinously
 heinousness
 heinousnesses
+heinz
 heir
 heirdom
 heirdoms
@@ -3634,6 +3657,7 @@ hemimorphy
 hemin
 hemina
 heminas
+hemingway
 hemins
 hemiola
 hemiolas
@@ -3835,6 +3859,7 @@ hended
 hendiadys
 hendiadyses
 hending
+hendrix
 hends
 henequen
 henequens
@@ -4051,6 +4076,7 @@ herbary
 herbed
 herbelet
 herbelets
+herbert
 herbicidal
 herbicidally
 herbicide
@@ -4146,6 +4172,7 @@ heredities
 hereditist
 hereditists
 heredity
+hereford
 herefrom
 herein
 hereinabove
@@ -4252,6 +4279,7 @@ hermetism
 hermetisms
 hermetist
 hermetists
+hermione
 hermit
 hermitage
 hermitages
@@ -4285,6 +4313,7 @@ herns
 hernshaw
 hernshaws
 hero
+herod
 heroes
 heroic
 heroical
@@ -4426,6 +4455,7 @@ hessonite
 hessonites
 hest
 hesternal
+hestia
 hests
 het
 hetaera
@@ -5213,11 +5243,13 @@ hilariousness
 hilariousnesses
 hilarities
 hilarity
+hilary
 hilch
 hilched
 hilches
 hilching
 hild
+hilda
 hilding
 hildings
 hili
@@ -5329,6 +5361,9 @@ hindshank
 hindshanks
 hindsight
 hindsights
+hindu
+hinduism
+hindus
 hindward
 hindwing
 hindwings
@@ -5414,6 +5449,7 @@ hippocentaur
 hippocentaurs
 hippocras
 hippocrases
+hippocrates
 hippocrepian
 hippodame
 hippodames
@@ -5693,6 +5729,7 @@ histrios
 hists
 hit
 hitch
+hitchcock
 hitched
 hitcher
 hitchers
@@ -5720,6 +5757,7 @@ hitherto
 hitherward
 hitherwards
 hithes
+hitler
 hitless
 hitman
 hitmen
@@ -6011,6 +6049,7 @@ hogties
 hogtying
 hogward
 hogwards
+hogwarts
 hogwash
 hogwashes
 hogweed
@@ -6086,6 +6125,7 @@ hokum
 hokums
 hokypokies
 hokypoky
+hola
 holandric
 holarchies
 holarchy
@@ -6126,6 +6166,7 @@ holesome
 holey
 holeyer
 holeyest
+holi
 holibut
 holibuts
 holiday
@@ -6198,6 +6239,7 @@ hollowwares
 holly
 hollyhock
 hollyhocks
+hollywood
 holm
 holmia
 holmias
@@ -6274,6 +6316,7 @@ holozoic
 holp
 holpen
 hols
+holst
 holstein
 holsteins
 holster
@@ -6892,6 +6935,7 @@ honkies
 honking
 honks
 honky
+honolulu
 honor
 honorabilities
 honorability
@@ -6932,6 +6976,7 @@ honouring
 honourless
 honours
 hons
+honshu
 hoo
 hooch
 hooches
@@ -7171,6 +7216,7 @@ hopscotching
 hoptoad
 hoptoads
 hora
+horace
 horah
 horahs
 horal
@@ -7414,6 +7460,7 @@ horseraces
 horseracing
 horseradish
 horseradishes
+horseriding
 horses
 horseshit
 horseshits
@@ -7666,6 +7713,7 @@ houdah
 houdahs
 houdan
 houdans
+houdini
 houf
 houfed
 houff
@@ -7836,6 +7884,7 @@ housiest
 housing
 housings
 housling
+houston
 houstonia
 houstonias
 hout
@@ -7875,6 +7924,7 @@ hoves
 hoving
 hovis
 how
+howard
 howbe
 howbeit
 howdah
@@ -8011,6 +8061,7 @@ huckstery
 huckstress
 huckstresses
 hudden
+huddersfield
 huddle
 huddled
 huddler
@@ -8021,6 +8072,7 @@ huddup
 hudibrastic
 hudna
 hudnas
+hudson
 hudud
 hududs
 hue
@@ -8067,6 +8119,8 @@ huggier
 huggiest
 hugging
 huggy
+hugh
+hugo
 hugs
 hugy
 huh
@@ -8175,6 +8229,7 @@ humans
 humas
 humate
 humates
+humber
 humble
 humblebee
 humblebees
@@ -9978,6 +10033,7 @@ hypnones
 hypnopaedia
 hypnopaedias
 hypnopompic
+hypnos
 hypnoses
 hypnosis
 hypnotee
@@ -10430,3 +10486,4 @@ hystricomorphs
 hyte
 hythe
 hythes
+hyundai

@@ -1,4 +1,5 @@
 i
+iago
 iamb
 iambi
 iambic
@@ -11,6 +12,7 @@ iambographers
 iambs
 iambus
 iambuses
+ian
 ianthine
 iatric
 iatrical
@@ -34,6 +36,7 @@ ibices
 ibidem
 ibis
 ibises
+ibiza
 ibogaine
 ibogaines
 ibrik
@@ -64,6 +67,8 @@ icecap
 icecapped
 icecaps
 icecream
+icecube
+icecubes
 iced
 icefall
 icefalls
@@ -272,6 +277,7 @@ ictus
 ictuses
 icy
 id
+idaho
 idant
 idants
 ide
@@ -645,6 +651,7 @@ ikan
 ikans
 ikat
 ikats
+ikea
 ikebana
 ikebanas
 ikon
@@ -764,6 +771,7 @@ illimitations
 illimited
 illinium
 illiniums
+illinois
 illipe
 illipes
 illiquation
@@ -1533,6 +1541,7 @@ immutableness
 immutablenesses
 immutably
 immy
+imogen
 imp
 impacable
 impact
@@ -3715,6 +3724,8 @@ indexterities
 indexterity
 india
 indian
+indiana
+indianapolis
 indias
 indican
 indicans
@@ -4122,6 +4133,7 @@ indurating
 induration
 indurations
 indurative
+indus
 indusia
 indusial
 indusiate
@@ -5082,6 +5094,7 @@ ingressive
 ingressiveness
 ingressivenesses
 ingressives
+ingrid
 ingroove
 ingrooved
 ingrooves
@@ -8833,6 +8846,7 @@ iodyrites
 iolite
 iolites
 ion
+iona
 ionic
 ionicities
 ionicity
@@ -8890,12 +8904,15 @@ iota
 iotacism
 iotacisms
 iotas
+iowa
 ipad
 ipecac
 ipecacs
 ipecacuanha
 ipecacuanhas
 iphone
+ipod
+ipods
 ipomoea
 ipomoeas
 ippon
@@ -8909,6 +8926,7 @@ iproniazids
 ipselateral
 ipsilateral
 ipsilaterally
+ipswich
 iracund
 iracundities
 iracundity
@@ -8939,6 +8957,7 @@ irefulness
 irefulnesses
 ireland
 ireless
+irene
 irenic
 irenical
 irenically
@@ -9383,9 +9402,11 @@ irrupts
 irukandji
 irukandjis
 is
+isaac
 isabel
 isabella
 isabellas
+isabelle
 isabelline
 isabellines
 isabels
@@ -9393,6 +9414,7 @@ isagoge
 isagoges
 isagogic
 isagogics
+isaiah
 isallobar
 isallobaric
 isallobars
@@ -9429,10 +9451,13 @@ isentropic
 isentropically
 ish
 ishes
+ishmael
 isinglass
 isinglasses
 isis
 isit
+isla
+islam
 islamabad
 island
 islanded
@@ -9993,6 +10018,7 @@ itself
 itsy
 itty
 iure
+ivan
 ivermectin
 ivermectins
 ivied

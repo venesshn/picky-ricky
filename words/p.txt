@@ -1089,6 +1089,7 @@ palynologist
 palynologists
 palynology
 pam
+pamela
 pampa
 pampas
 pampases
@@ -1144,6 +1145,7 @@ panaritiums
 panarthritis
 panarthritises
 panary
+panasonic
 panatela
 panatelas
 panatella
@@ -1409,6 +1411,7 @@ panjandarums
 panjandra
 panjandrum
 panjandrums
+pankhurst
 panko
 pankos
 panleucopenia
@@ -3492,6 +3495,7 @@ pasters
 pastes
 pasteup
 pasteups
+pasteur
 pasteurella
 pasteurellae
 pasteurellas
@@ -3841,6 +3845,7 @@ patriates
 patriating
 patriation
 patriations
+patricia
 patrician
 patricianly
 patricians
@@ -4001,9 +4006,11 @@ paughtier
 paughtiest
 paughty
 paul
+paula
 pauldron
 pauldrons
 paulin
+pauline
 paulins
 paulownia
 paulownias
@@ -4200,6 +4207,7 @@ payor
 payors
 payout
 payouts
+paypal
 payphone
 payphones
 payroll
@@ -4216,6 +4224,8 @@ pazazz
 pazazzes
 pazzazz
 pazzazzes
+pc
+pcs
 pe
 pea
 peaberries
@@ -5322,6 +5332,7 @@ pennoncelles
 pennoncels
 pennoned
 pennons
+pennsylvania
 penny
 pennyboy
 pennyboys
@@ -5664,6 +5675,8 @@ peppermints
 pepperminty
 pepperoni
 pepperonis
+pepperpot
+pepperpots
 peppers
 peppertree
 peppertrees
@@ -7014,6 +7027,7 @@ pertakes
 pertaking
 perter
 pertest
+perth
 perthite
 perthites
 perthitic
@@ -7261,10 +7275,12 @@ petcharies
 petchary
 petcock
 petcocks
+pete
 petechia
 petechiae
 petechial
 peter
+peterborough
 petered
 petering
 peterman
@@ -7463,6 +7479,7 @@ petuntse
 petuntses
 petuntze
 petuntzes
+peugeot
 pew
 pewee
 pewees
@@ -7996,6 +8013,7 @@ phialiform
 phialled
 phialling
 phials
+phil
 philabeg
 philabegs
 philadelphia
@@ -8040,12 +8058,14 @@ philhorse
 philhorses
 philibeg
 philibegs
+philip
 philippic
 philippics
 philippina
 philippinas
 philippine
 philippines
+philips
 philistia
 philistias
 philistine
@@ -8281,6 +8301,10 @@ phonautograph
 phonautographic
 phonautographs
 phone
+phonebook
+phonebooks
+phonebox
+phoneboxes
 phonecam
 phonecams
 phonecard
@@ -9067,6 +9091,8 @@ phragmoplasts
 phrasal
 phrasally
 phrase
+phrasebook
+phrasebooks
 phrased
 phraseless
 phrasemaker
@@ -9571,6 +9597,7 @@ picarooning
 picaroons
 picaros
 picas
+picasso
 picayune
 picayunes
 picayunish
@@ -10109,6 +10136,7 @@ pihoihoi
 pihoihois
 piing
 pika
+pikachu
 pikake
 pikakes
 pikas
@@ -10147,6 +10175,8 @@ pilar
 pilaster
 pilastered
 pilasters
+pilate
+pilates
 pilau
 pilaus
 pilaw
@@ -10617,6 +10647,7 @@ pinnules
 pinny
 pinnywinkle
 pinnywinkles
+pinocchio
 pinochle
 pinochles
 pinocle
@@ -10912,6 +10943,7 @@ piscators
 piscatory
 piscatrix
 piscatrixes
+pisces
 piscicolous
 piscicultural
 pisciculturally
@@ -11145,6 +11177,7 @@ pittite
 pittites
 pittosporum
 pittosporums
+pittsburgh
 pituita
 pituitaries
 pituitary
@@ -11837,6 +11870,7 @@ platitudinizes
 platitudinizing
 platitudinous
 platitudinously
+plato
 platonic
 platonically
 platonics
@@ -11971,6 +12005,8 @@ playschools
 playslip
 playslips
 playsome
+playstation
+playstations
 playsuit
 playsuits
 plaything
@@ -12819,6 +12855,7 @@ plyer
 plyers
 plying
 plyingly
+plymouth
 plyometric
 plyometrics
 plywood
@@ -13359,6 +13396,7 @@ polarographically
 polarographies
 polarographs
 polarography
+polaroid
 polaron
 polarons
 polars
@@ -13630,6 +13668,7 @@ polluting
 pollution
 pollutions
 pollutive
+pollux
 polly
 pollyanna
 pollyannaish
@@ -14284,6 +14323,7 @@ pompadoured
 pompadours
 pompano
 pompanos
+pompeii
 pompelmoose
 pompelmooses
 pompelmous
@@ -14521,6 +14561,7 @@ pooking
 pookit
 pooks
 pool
+poole
 pooled
 pooler
 poolers
@@ -14681,6 +14722,8 @@ popsie
 popsies
 popsock
 popsocks
+popstar
+popstars
 popster
 popsters
 popstrel
@@ -14908,6 +14951,7 @@ porrigo
 porrigos
 porringer
 porringers
+porsche
 port
 porta
 portabella
@@ -14985,6 +15029,7 @@ porthos
 porthoses
 porthouse
 porthouses
+portia
 portico
 porticoed
 porticoes
@@ -15059,6 +15104,7 @@ portress
 portresses
 ports
 portside
+portsmouth
 portugal
 portuguese
 portulaca
@@ -15791,6 +15837,7 @@ potluck
 potlucks
 potman
 potmen
+potomac
 potometer
 potometers
 potoo
@@ -16200,6 +16247,7 @@ practive
 practolol
 practolols
 prad
+prada
 prads
 praeamble
 praeambles
@@ -18478,6 +18526,7 @@ presignify
 presignifying
 preslaughter
 presleep
+presley
 preslice
 presliced
 preslices
@@ -18598,6 +18647,7 @@ presting
 prestissimo
 prestissimos
 presto
+preston
 prestorage
 prestorages
 prestore
@@ -19097,6 +19147,7 @@ primaries
 primarily
 primariness
 primarinesses
+primark
 primary
 primas
 primatal
@@ -19266,6 +19317,7 @@ princock
 princocks
 princox
 princoxes
+pringles
 prink
 prinked
 prinker
@@ -19327,6 +19379,7 @@ priorships
 priory
 prisage
 prisages
+priscilla
 prise
 prised
 priser
@@ -21039,6 +21092,7 @@ prospered
 prospering
 prosperities
 prosperity
+prospero
 prosperous
 prosperously
 prosperousness
@@ -21232,6 +21286,7 @@ protervities
 protervity
 protest
 protestant
+protestantism
 protestants
 protestation
 protestations
@@ -22430,6 +22485,7 @@ publishments
 pubs
 pucan
 pucans
+puccini
 pucciniaceous
 puccoon
 puccoons
@@ -24124,6 +24180,7 @@ pyrrols
 pyruvate
 pyruvates
 pyruvic
+pythagoras
 pythium
 pythiums
 pythogenic

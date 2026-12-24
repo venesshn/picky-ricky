@@ -11,6 +11,7 @@ tabarded
 tabards
 tabaret
 tabarets
+tabasco
 tabasheer
 tabasheers
 tabashir
@@ -62,6 +63,7 @@ tabi
 tabid
 tabinet
 tabinets
+tabitha
 tabla
 tablanette
 tablanettes
@@ -448,12 +450,14 @@ tagrags
 tags
 taguan
 taguans
+tagus
 taha
 tahas
 tahina
 tahinas
 tahini
 tahinis
+tahiti
 tahr
 tahrs
 tahsil
@@ -862,6 +866,7 @@ tamanoir
 tamanoirs
 tamanu
 tamanus
+tamar
 tamara
 tamarack
 tamaracks
@@ -949,10 +954,12 @@ tammying
 tamoxifen
 tamoxifens
 tamp
+tampa
 tampala
 tampalas
 tampan
 tampans
+tampax
 tamped
 tamper
 tampered
@@ -1196,12 +1203,14 @@ tantrum
 tantrums
 tanuki
 tanukis
+tanya
 tanyard
 tanyards
 tanzania
 tanzanite
 tanzanites
 tao
+taoism
 taonga
 taongas
 taos
@@ -1624,6 +1633,7 @@ taskwork
 taskworks
 taslet
 taslets
+tasmania
 tass
 tasse
 tassel
@@ -2012,6 +2022,7 @@ tazza
 tazzas
 tazze
 tbilisi
+tchaikovsky
 tchick
 tchicked
 tchicking
@@ -2163,6 +2174,8 @@ teasels
 teaser
 teasers
 teases
+teaset
+teasets
 teashop
 teashops
 teasing
@@ -3290,6 +3303,7 @@ tenemented
 tenements
 tenendum
 tenendums
+tenerife
 tenes
 tenesmic
 tenesmus
@@ -3316,6 +3330,7 @@ tenne
 tenner
 tenners
 tennes
+tennessee
 tennies
 tennis
 tennises
@@ -3625,10 +3640,12 @@ terefa
 terefah
 terek
 tereks
+terence
 terephthalate
 terephthalates
 terephthalic
 teres
+teresa
 terete
 teretes
 terf
@@ -3906,8 +3923,10 @@ terzettos
 tes
 teschenite
 teschenites
+tesco
 tesla
 teslas
+tess
 tessaraglot
 tesselate
 tesselated
@@ -4392,6 +4411,7 @@ thallus
 thalluses
 thalweg
 thalwegs
+thames
 than
 thana
 thanadar
@@ -4465,6 +4485,7 @@ thanna
 thannah
 thannahs
 thannas
+thanos
 thans
 thar
 tharborough
@@ -4637,6 +4658,7 @@ thelements
 thelf
 thelitis
 thelitises
+thelma
 thelves
 thelytokies
 thelytokous
@@ -4673,6 +4695,7 @@ thenceforth
 thenceforward
 thenceforwards
 thens
+theo
 theobromine
 theobromines
 theocentric
@@ -4898,6 +4921,7 @@ thereof
 thereon
 thereout
 theres
+theresa
 therethrough
 thereto
 theretofore
@@ -5501,6 +5525,7 @@ tholobates
 tholoi
 tholos
 tholus
+thomas
 thon
 thonder
 thong
@@ -6021,6 +6046,7 @@ thulium
 thuliums
 thumb
 thumbed
+thumbelina
 thumbhole
 thumbholes
 thumbier
@@ -6248,6 +6274,8 @@ tiara
 tiaraed
 tiaras
 tiars
+tiber
+tibet
 tibetan
 tibia
 tibiae
@@ -6476,6 +6504,7 @@ tigerwoods
 tigery
 tiges
 tigged
+tigger
 tigging
 tiggywinkle
 tiggywinkles
@@ -6517,6 +6546,7 @@ tigresses
 tigridia
 tigridias
 tigrine
+tigris
 tigrish
 tigrishly
 tigrishness
@@ -6605,6 +6635,7 @@ tiltrotors
 tilts
 tiltyard
 tiltyards
+tim
 timarau
 timaraus
 timariot
@@ -6954,6 +6985,7 @@ tipper
 tippers
 tippet
 tippets
+tippex
 tippier
 tippiest
 tipping
@@ -7254,6 +7286,7 @@ tivy
 tix
 tiyin
 tiyins
+tizer
 tizwas
 tizwases
 tizz
@@ -7319,6 +7352,7 @@ tobaccoless
 tobacconist
 tobacconists
 tobaccos
+tobago
 tobies
 toboggan
 tobogganed
@@ -7610,6 +7644,7 @@ tolidines
 tolidins
 toling
 tolings
+tolkien
 toll
 tollable
 tollage
@@ -7645,6 +7680,7 @@ tolsel
 tolsels
 tolsey
 tolseys
+tolstoy
 tolt
 tolter
 toltered
@@ -8339,6 +8375,7 @@ torporific
 torpors
 torquate
 torquated
+torquay
 torque
 torqued
 torquer
@@ -8403,6 +8440,7 @@ torte
 tortelli
 tortellini
 tortellinis
+tortelloni
 torten
 tortes
 tortfeasor
@@ -8986,6 +9024,7 @@ toyo
 toyon
 toyons
 toyos
+toyota
 toys
 toyshop
 toyshops
@@ -9030,6 +9069,7 @@ tracery
 traces
 traceur
 traceurs
+tracey
 trachea
 tracheae
 tracheal
@@ -9155,6 +9195,7 @@ tractrix
 tracts
 tractus
 tractuses
+tracy
 trad
 tradable
 trade
@@ -9345,6 +9386,7 @@ trainman
 trainmen
 trains
 trainspotterish
+trainspotting
 trainway
 trainways
 traipse
@@ -10452,6 +10494,8 @@ tredrilles
 tree
 treecreeper
 treed
+treefrog
+treefrogs
 treehopper
 treehoppers
 treehouse
@@ -10607,6 +10651,7 @@ trendyism
 trendyisms
 trenise
 trenises
+trent
 trental
 trentals
 trepan
@@ -10685,6 +10730,7 @@ trevis
 trevises
 treviss
 trevisses
+trevor
 trew
 trews
 trewsman
@@ -12140,6 +12186,7 @@ troths
 trotline
 trotlines
 trots
+trotsky
 trotted
 trotter
 trotters
@@ -12331,6 +12378,7 @@ trudgers
 trudges
 trudging
 trudgings
+trudy
 true
 trueblue
 trueblues
@@ -12434,6 +12482,7 @@ truquage
 truquages
 truqueur
 truqueurs
+truro
 truss
 trussed
 trusser
@@ -12814,6 +12863,7 @@ tuckshop
 tuckshops
 tucotuco
 tucotucos
+tucson
 tucutuco
 tucutucos
 tucutucu
@@ -12924,6 +12974,7 @@ tullibee
 tullibees
 tulpa
 tulpas
+tulsa
 tulwar
 tulwars
 tum
@@ -13289,6 +13340,7 @@ turgite
 turgites
 turgor
 turgors
+turing
 turion
 turions
 turista
@@ -13486,6 +13538,7 @@ tussurs
 tut
 tutania
 tutanias
+tutankhamun
 tutee
 tutees
 tutelage
@@ -13571,6 +13624,8 @@ tuyeres
 tuyers
 tuzz
 tuzzes
+tv
+tvs
 twa
 twaddle
 twaddled
@@ -13901,6 +13956,7 @@ twittery
 twitting
 twittingly
 twittings
+twix
 twixt
 twizzle
 twizzled
@@ -14207,6 +14263,7 @@ tyrosine
 tyrosines
 tyrothricin
 tyrothricins
+tyson
 tystie
 tysties
 tyte

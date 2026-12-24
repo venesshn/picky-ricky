@@ -303,6 +303,7 @@ cadaverous
 cadaverously
 cadaverousness
 cadavers
+cadbury
 caddice
 caddices
 caddie
@@ -810,6 +811,7 @@ calfskin
 calfskins
 caliatour
 caliatours
+caliban
 caliber
 calibered
 calibers
@@ -977,6 +979,7 @@ callows
 calls
 calltime
 calltimes
+callum
 calluna
 callunas
 callus
@@ -1010,6 +1013,7 @@ calmy
 calo
 calomel
 calomels
+calor
 calorescence
 calorescences
 calorescent
@@ -1062,6 +1066,7 @@ calpacs
 calpain
 calpains
 calpas
+calpol
 calps
 calque
 calqued
@@ -1206,6 +1211,7 @@ cambrel
 cambrels
 cambric
 cambrics
+cambridge
 camcorder
 camcorders
 came
@@ -1263,6 +1269,7 @@ camerlengo
 camerlengos
 camerlingo
 camerlingos
+cameron
 cameroon
 cames
 camese
@@ -2130,6 +2137,7 @@ capelin
 capeline
 capelines
 capelins
+capella
 capellet
 capellets
 capelline
@@ -2299,6 +2307,7 @@ cappuccinos
 caprate
 caprates
 capreolate
+capri
 capric
 capricci
 capriccio
@@ -2310,6 +2319,7 @@ capricious
 capriciously
 capriciousness
 capriciousnesses
+capricorn
 caprid
 caprids
 caprification
@@ -3084,6 +3094,7 @@ carling
 carlings
 carlins
 carlish
+carlisle
 carload
 carloads
 carlock
@@ -3091,6 +3102,7 @@ carlocks
 carlot
 carlots
 carls
+carlsberg
 carmagnole
 carmagnoles
 carmaker
@@ -3200,6 +3212,8 @@ caroled
 caroler
 carolers
 caroli
+carolina
+caroline
 caroling
 carolings
 carolled
@@ -3210,6 +3224,7 @@ carollings
 carols
 carolus
 caroluses
+carolyn
 carom
 caromed
 caromel
@@ -4283,6 +4298,7 @@ cathedratic
 cathepsin
 cathepsins
 catheptic
+catherine
 catheter
 catheterisation
 catheterise
@@ -4425,6 +4441,7 @@ cattleyas
 catty
 catwalk
 catwalks
+catwoman
 catworks
 catworm
 catworms
@@ -4739,6 +4756,9 @@ cayuses
 caz
 cazique
 caziques
+cctv
+cd
+cds
 ceanothus
 ceanothuses
 ceas
@@ -4766,6 +4786,7 @@ ceboids
 ceca
 cecal
 cecally
+cecilia
 cecils
 cecities
 cecitis
@@ -5662,6 +5683,7 @@ ceylanite
 ceylanites
 ceylonite
 ceylonites
+cezanne
 cezve
 cezves
 ch
@@ -5772,6 +5794,7 @@ chaining
 chainless
 chainlet
 chainlets
+chainmail
 chainman
 chainmen
 chainplate
@@ -6084,6 +6107,7 @@ chandlerings
 chandlerly
 chandlers
 chandlery
+chanel
 chanfron
 chanfrons
 chang
@@ -6248,6 +6272,7 @@ chapless
 chaplet
 chapleted
 chaplets
+chaplin
 chapman
 chapmanship
 chapmanships
@@ -6443,6 +6468,7 @@ charlatanistic
 charlatanries
 charlatanry
 charlatans
+charles
 charleston
 charlestoned
 charlestoning
@@ -6653,6 +6679,7 @@ chattinesses
 chatting
 chattis
 chatty
+chaucer
 chaudfroid
 chaudfroids
 chaufe
@@ -7242,6 +7269,7 @@ cherups
 chervil
 chervils
 chervonets
+cherwell
 cheshire
 cheshires
 chesil
@@ -7264,6 +7292,7 @@ chessylite
 chessylites
 chest
 chested
+chester
 chesterfield
 chesterfields
 chestful
@@ -8034,6 +8063,7 @@ chloanthites
 chloasma
 chloasmas
 chloasmata
+chloe
 chloracetic
 chloracne
 chloracnes
@@ -8701,6 +8731,7 @@ chrestomathic
 chrestomathical
 chrestomathies
 chrestomathy
+chris
 chrism
 chrisma
 chrismal
@@ -8726,14 +8757,18 @@ christens
 christian
 christiania
 christianias
+christianity
 christians
 christie
 christies
+christina
+christine
 christmas
 christom
 christoms
 christophanies
 christophany
+christopher
 christy
 chroma
 chromaffin
@@ -9128,6 +9163,7 @@ churchianities
 churchianity
 churchier
 churchiest
+churchill
 churching
 churchings
 churchism
@@ -9433,6 +9469,7 @@ cinchonized
 cinchonizes
 cinchonizing
 cincinnate
+cincinnati
 cincinnus
 cincinnuses
 cinct
@@ -9447,6 +9484,7 @@ cindering
 cinderous
 cinders
 cindery
+cindy
 cine
 cineangiography
 cineast
@@ -9960,6 +9998,7 @@ citrines
 citrinin
 citrinins
 citrins
+citroen
 citron
 citronella
 citronellal
@@ -10130,6 +10169,7 @@ clairaudiently
 clairaudients
 claircolle
 claircolles
+claire
 clairschach
 clairschachs
 clairvoyance
@@ -10293,10 +10333,12 @@ claquers
 claques
 claqueur
 claqueurs
+clara
 clarabella
 clarabellas
 clarain
 clarains
+clare
 clarence
 clarences
 clarendon
@@ -10805,6 +10847,7 @@ cleughs
 cleve
 cleveite
 cleveites
+cleveland
 clever
 cleveralities
 cleverality
@@ -11015,6 +11058,7 @@ clint
 clintonia
 clintonias
 clints
+clio
 cliometric
 cliometrical
 cliometrician
@@ -11092,6 +11136,7 @@ clitter
 clittered
 clittering
 clitters
+clive
 clivers
 clivia
 clivias
@@ -11541,6 +11586,9 @@ cluttering
 clutters
 cluttery
 cly
+clyde
+clydesdale
+clydesdales
 clying
 clype
 clypeal
@@ -12986,6 +13034,7 @@ colby
 colbys
 colcannon
 colcannons
+colchester
 colchica
 colchicine
 colchicines
@@ -13064,6 +13113,7 @@ colewort
 coleworts
 coley
 coleys
+colgate
 colibri
 colibris
 colic
@@ -13697,6 +13747,7 @@ columbites
 columbium
 columbiums
 columbous
+columbus
 columel
 columella
 columellae
@@ -15372,6 +15423,7 @@ concordant
 concordantly
 concordat
 concordats
+concorde
 concorded
 concordial
 concording
@@ -16308,6 +16360,7 @@ connectednesses
 connecter
 connecters
 connectible
+connecticut
 connecting
 connection
 connectional
@@ -16359,6 +16412,7 @@ connoisseur
 connoisseurs
 connoisseurship
 connoisseurships
+connor
 connotate
 connotated
 connotates
@@ -18130,6 +18184,7 @@ copepods
 coper
 copered
 copering
+copernicus
 copers
 copes
 copesetic
@@ -18472,6 +18527,7 @@ cordately
 cordectomies
 cordectomy
 corded
+cordelia
 cordelle
 cordelled
 cordelles
@@ -18589,6 +18645,7 @@ coreys
 corf
 corfhouse
 corfhouses
+corfu
 corgi
 corgis
 coria
@@ -18716,6 +18773,8 @@ cornering
 cornerman
 cornermen
 corners
+cornershop
+cornershops
 cornerstone
 cornerstones
 cornerways
@@ -19149,6 +19208,7 @@ corruptor
 corruptors
 corrupts
 cors
+corsa
 corsac
 corsacs
 corsage
@@ -19173,6 +19233,7 @@ corsetry
 corsets
 corsey
 corseys
+corsica
 corsive
 corsives
 corslet
@@ -20549,6 +20610,7 @@ covenantors
 covenants
 covens
 covent
+coventry
 covents
 cover
 coverable
@@ -21274,6 +21336,7 @@ crawl
 crawled
 crawler
 crawlers
+crawley
 crawlier
 crawliest
 crawling
@@ -21699,6 +21762,7 @@ cresyls
 cretaceous
 cretaceouses
 cretaceously
+crete
 cretic
 cretics
 cretin
@@ -22152,6 +22216,7 @@ cromorna
 cromornas
 cromorne
 cromornes
+cromwell
 crone
 crones
 cronet
@@ -22358,6 +22423,8 @@ crosstie
 crosstied
 crossties
 crosstown
+crosstrainer
+crosstrainers
 crosstree
 crosstrees
 crosswalk
@@ -24170,6 +24237,8 @@ cuz
 cuzzes
 cuzzie
 cuzzies
+cv
+cvs
 cwm
 cwms
 cwtch
@@ -24550,6 +24619,7 @@ cymbalom
 cymbaloms
 cymbalos
 cymbals
+cymbeline
 cymbidia
 cymbidium
 cymbidiums

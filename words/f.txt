@@ -89,6 +89,8 @@ faceman
 facemask
 facemasks
 facemen
+facepack
+facepacks
 faceplate
 faceplates
 faceprint
@@ -641,6 +643,7 @@ falsism
 falsisms
 falsities
 falsity
+falstaff
 faltboat
 faltboats
 falter
@@ -1806,6 +1809,7 @@ federative
 federatively
 federator
 federators
+federer
 fedex
 fedexed
 fedexes
@@ -1990,6 +1994,7 @@ felinenesses
 felines
 felinities
 felinity
+felix
 fell
 fella
 fellable
@@ -2346,6 +2351,7 @@ ferocities
 ferocity
 ferrandine
 ferrandines
+ferrari
 ferrate
 ferrates
 ferredoxin
@@ -3568,6 +3574,8 @@ fineering
 fineers
 fineish
 fineless
+fineliner
+fineliners
 finely
 fineness
 finenesses
@@ -3693,6 +3701,7 @@ finless
 finlike
 finmark
 finmarks
+finn
 finnac
 finnack
 finnacks
@@ -3726,6 +3735,7 @@ finochios
 finos
 fins
 finsko
+fiona
 fioratura
 fioraturae
 fiord
@@ -5115,6 +5125,8 @@ flinty
 flip
 flipbook
 flipbooks
+flipchart
+flipcharts
 flipflop
 flipflopped
 flipflopping
@@ -5380,6 +5392,7 @@ floricultures
 floriculturist
 floriculturists
 florid
+florida
 floridean
 florideans
 florideous
@@ -8200,6 +8213,7 @@ framplers
 frampold
 franc
 france
+frances
 franchise
 franchised
 franchisee
@@ -8214,6 +8228,7 @@ franchisor
 franchisors
 francisation
 francisations
+francisco
 francise
 francised
 francises
@@ -8262,6 +8277,7 @@ frankable
 frankalmoign
 frankalmoigns
 franked
+frankenstein
 franker
 frankers
 frankest
@@ -8425,8 +8441,10 @@ freckliest
 freckling
 frecklings
 freckly
+fred
 fredaine
 fredaines
+freddie
 free
 freebase
 freebased
@@ -8715,6 +8733,7 @@ frettings
 fretty
 fretwork
 fretworks
+freud
 freya
 friabilities
 friability

@@ -2,6 +2,7 @@ u
 ua
 uakari
 uakaris
+uber
 uberous
 ubersexual
 ubersexuals
@@ -5569,6 +5570,8 @@ unphonetic
 unpick
 unpickable
 unpicked
+unpicker
+unpickers
 unpicking
 unpicks
 unpicturesque
@@ -9065,6 +9068,7 @@ ursiform
 ursine
 urson
 ursons
+ursula
 urtext
 urtexts
 urtica
@@ -9141,6 +9145,7 @@ ushers
 ushership
 usherships
 using
+usk
 usnea
 usneas
 usquabae
@@ -9214,6 +9219,7 @@ usward
 uswards
 ut
 uta
+utah
 utas
 utases
 ute

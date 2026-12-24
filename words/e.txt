@@ -317,6 +317,7 @@ eavestrough
 eavestroughs
 ebauche
 ebauches
+ebay
 ebayer
 ebayers
 ebaying
@@ -345,6 +346,7 @@ ebionize
 ebionized
 ebionizes
 ebionizing
+ebola
 ebon
 ebonics
 ebonies
@@ -377,6 +379,7 @@ ebrillades
 ebriose
 ebriosities
 ebriosity
+ebro
 ebullience
 ebulliences
 ebulliencies
@@ -891,6 +894,7 @@ edentate
 edentates
 edentulate
 edentulous
+edgar
 edge
 edgebone
 edgebones
@@ -937,9 +941,11 @@ edifyingly
 edile
 ediles
 edinburgh
+edison
 edit
 editable
 edited
+edith
 editing
 editings
 edition
@@ -1032,6 +1038,8 @@ edulcorator
 edulcorators
 edutainment
 edutainments
+edward
+edwin
 ee
 eech
 eeched
@@ -1402,6 +1410,7 @@ ehing
 ehs
 eicosanoid
 eicosanoids
+eid
 eide
 eident
 eider
@@ -1473,6 +1482,7 @@ eild
 eilding
 eildings
 eilds
+eileen
 eina
 eine
 einkorn
@@ -1568,6 +1578,7 @@ elaeolites
 elaeoptene
 elaeoptenes
 elain
+elaine
 elains
 elaiosome
 elaiosomes
@@ -1646,6 +1657,7 @@ elation
 elations
 elative
 elatives
+elbe
 elbow
 elbowed
 elbowing
@@ -1681,6 +1693,7 @@ eldresses
 eldrich
 eldritch
 elds
+eleanor
 elecampane
 elecampanes
 elect
@@ -2146,6 +2159,7 @@ elflike
 elflock
 elflocks
 elfs
+elgar
 elhi
 eliad
 eliads
@@ -2170,6 +2184,7 @@ eligibility
 eligible
 eligibles
 eligibly
+elijah
 eliminabilities
 eliminability
 eliminable
@@ -2197,13 +2212,17 @@ elitist
 elitists
 elixir
 elixirs
+elizabeth
 elk
 elkhorn
 elkhound
 elkhounds
 elks
 ell
+ella
 ellagic
+ellen
+elliot
 ellipse
 ellipses
 ellipsis
@@ -2219,6 +2238,7 @@ ellipticalness
 ellipticals
 ellipticities
 ellipticity
+ellis
 ellops
 ellopses
 ells
@@ -2228,6 +2248,7 @@ elm
 elmen
 elmier
 elmiest
+elmo
 elms
 elmwood
 elmwoods
@@ -2297,6 +2318,7 @@ elsewhither
 elsewise
 elshin
 elshins
+elsie
 elsin
 elsins
 elt
@@ -2374,10 +2396,12 @@ elvans
 elver
 elvers
 elves
+elvis
 elvish
 elvishly
 elvishness
 elvishnesses
+ely
 elysian
 elytra
 elytral
@@ -2994,6 +3018,7 @@ emigrations
 emigratory
 emigre
 emigres
+emily
 eminence
 eminences
 eminencies
@@ -7227,6 +7252,7 @@ ern
 erne
 erned
 ernes
+ernest
 erning
 erns
 erodable
@@ -7476,6 +7502,7 @@ erythrosine
 erythrosines
 erythrosins
 es
+esau
 escabeche
 escabeches
 escadrille
@@ -7648,6 +7675,8 @@ eskars
 esker
 eskers
 eskies
+eskimo
+eskimos
 esky
 esloin
 esloined
@@ -7830,6 +7859,7 @@ esterifies
 esterify
 esterifying
 esters
+esther
 estheses
 esthesia
 esthesias
@@ -8049,6 +8079,7 @@ ethal
 ethals
 ethambutol
 ethambutols
+ethan
 ethanal
 ethanals
 ethane
@@ -8066,6 +8097,7 @@ ethanols
 ethanoyl
 ethanoyls
 ethe
+ethel
 ethene
 ethenes
 etheostomine
@@ -8305,6 +8337,7 @@ etna
 etnas
 etoile
 etoiles
+eton
 etonogestrel
 etonogestrels
 etouffee
@@ -8401,6 +8434,7 @@ euchromatin
 euchromatins
 euclase
 euclases
+euclid
 euclidean
 euclidian
 eucrite
@@ -8652,6 +8686,7 @@ euphrasia
 euphrasias
 euphrasies
 euphrasy
+euphrates
 euphroe
 euphroes
 euphuise
@@ -8731,8 +8766,10 @@ europiums
 europop
 europops
 euros
+eurostar
 euroterminal
 euroterminals
+eurovision
 eurybath
 eurybathic
 eurybaths
@@ -8838,6 +8875,7 @@ eutropous
 eutropy
 euxenite
 euxenites
+eva
 evacuant
 evacuants
 evacuate
@@ -8978,6 +9016,7 @@ evectional
 evections
 evejar
 evejars
+evelyn
 even
 evened
 evenement
@@ -9040,6 +9079,7 @@ eventuations
 ever
 everblooming
 everduring
+everest
 everglade
 everglades
 evergreen
@@ -9105,6 +9145,7 @@ evidentially
 evidentiary
 evidently
 evidents
+evie
 evil
 evildoer
 evildoers
@@ -9371,6 +9412,7 @@ exasperations
 exasperative
 exasperator
 exasperators
+excalibur
 excamb
 excambed
 excambing
@@ -9700,6 +9742,7 @@ excuses
 excusing
 excusingly
 excusive
+exe
 exeat
 exeats
 exec
@@ -9843,6 +9886,7 @@ exertions
 exertive
 exerts
 exes
+exeter
 exeunt
 exfiltrate
 exfiltrated
@@ -11311,9 +11355,13 @@ eyelifts
 eyelike
 eyeliner
 eyeliners
+eyemask
+eyemasks
 eyen
 eyeopener
 eyeopeners
+eyepatch
+eyepatches
 eyepiece
 eyepieces
 eyepoint
@@ -11371,3 +11419,4 @@ eyrie
 eyries
 eyrir
 eyry
+ezekiel

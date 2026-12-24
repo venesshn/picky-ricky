@@ -245,6 +245,7 @@ valerian
 valerianaceous
 valerians
 valeric
+valerie
 vales
 valet
 valeta
@@ -935,6 +936,7 @@ vatful
 vatfuls
 vatic
 vatical
+vatican
 vaticide
 vaticides
 vaticinal
@@ -1016,6 +1018,7 @@ vauted
 vautes
 vauting
 vauts
+vauxhall
 vav
 vavasor
 vavasories
@@ -1462,6 +1465,7 @@ veniality
 venially
 venialness
 venialnesses
+venice
 venidium
 venidiums
 venin
@@ -1737,6 +1741,7 @@ verderor
 verderors
 verdet
 verdets
+verdi
 verdict
 verdicts
 verdigris
@@ -1901,6 +1906,7 @@ vermins
 verminy
 vermis
 vermivorous
+vermont
 vermoulu
 vermouth
 vermouths
@@ -1952,6 +1958,8 @@ vernissage
 vernissages
 vernix
 vernixes
+vernon
+verona
 veronal
 veronals
 veronica
@@ -1979,6 +1987,7 @@ verry
 vers
 versabilities
 versability
+versace
 versal
 versals
 versant
@@ -2219,6 +2228,7 @@ vesuvian
 vesuvianite
 vesuvianites
 vesuvians
+vesuvius
 vet
 vetch
 vetches
@@ -2472,6 +2482,7 @@ vicissitude
 vicissitudes
 vicissitudinary
 vicissitudinous
+vicky
 vicomte
 vicomtes
 vicomtesse
@@ -2813,6 +2824,7 @@ vimina
 viminal
 vimineous
 vims
+vimto
 vin
 vina
 vinaceous
@@ -2827,6 +2839,7 @@ vinblastine
 vinblastines
 vinca
 vincas
+vincent
 vincibilities
 vincibility
 vincible
@@ -3059,6 +3072,7 @@ virge
 virger
 virgers
 virges
+virgil
 virgin
 virginal
 virginalist
@@ -3079,6 +3093,7 @@ virginium
 virginiums
 virginly
 virgins
+virgo
 virgulate
 virgule
 virgules
@@ -3590,6 +3605,7 @@ vivacities
 vivacity
 vivaed
 vivaing
+vivaldi
 vivamente
 vivandier
 vivandiere
@@ -3618,6 +3634,7 @@ viverrine
 viverrines
 vivers
 vives
+vivian
 vivianite
 vivianites
 vivid
@@ -3967,6 +3984,7 @@ volcanologist
 volcanologists
 volcanology
 volcanos
+voldemort
 vole
 voled
 volens
@@ -3975,6 +3993,7 @@ volery
 voles
 volet
 volets
+volga
 voling
 volitant
 volitate
@@ -4000,6 +4019,7 @@ volkslied
 volkslieder
 volksraad
 volksraads
+volkswagen
 volley
 volleyball
 volleyballs
@@ -4022,6 +4042,7 @@ volta
 voltage
 voltages
 voltaic
+voltaire
 voltaism
 voltaisms
 voltameter
@@ -4136,6 +4157,7 @@ volve
 volved
 volves
 volving
+volvo
 volvox
 volvoxes
 volvuli

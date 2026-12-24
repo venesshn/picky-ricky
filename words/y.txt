@@ -113,6 +113,7 @@ yamun
 yamuns
 yang
 yangs
+yangtze
 yank
 yanked
 yankee
@@ -658,6 +659,7 @@ yocks
 yoctosecond
 yoctoseconds
 yod
+yoda
 yode
 yodel
 yodeled
@@ -952,6 +954,7 @@ yukkiest
 yukking
 yukky
 yuko
+yukon
 yukos
 yuks
 yuky
@@ -1004,5 +1007,6 @@ yutz
 yutzes
 yuzu
 yuzus
+yvonne
 ywis
 ywroke

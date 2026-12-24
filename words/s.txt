@@ -87,6 +87,7 @@ sabreur
 sabreurs
 sabrewing
 sabrewings
+sabrina
 sabring
 sabs
 sabuline
@@ -260,6 +261,7 @@ sacramentaries
 sacramentary
 sacramented
 sacramenting
+sacramento
 sacraments
 sacraria
 sacrarial
@@ -364,6 +366,7 @@ sadhes
 sadhu
 sadhus
 sadi
+sadie
 sadiron
 sadirons
 sadis
@@ -509,6 +512,7 @@ sagitta
 sagittal
 sagittally
 sagittaries
+sagittarius
 sagittary
 sagittas
 sagittate
@@ -527,6 +531,7 @@ saguin
 saguins
 sagum
 sagy
+sahara
 saheb
 sahebs
 sahib
@@ -615,6 +620,7 @@ sainfoin
 sainfoins
 saining
 sains
+sainsbury
 saint
 saintdom
 saintdoms
@@ -743,6 +749,7 @@ saleable
 saleableness
 saleablenesses
 saleably
+salem
 salep
 saleps
 saleratus
@@ -850,6 +857,7 @@ salinometers
 salinometric
 salinometries
 salinometry
+salisbury
 saliva
 salival
 salivary
@@ -922,6 +930,7 @@ salmons
 salmony
 salol
 salols
+salome
 salometer
 salometers
 salon
@@ -1106,6 +1115,7 @@ salvable
 salvableness
 salvablenesses
 salvably
+salvador
 salvage
 salvageabilities
 salvageability
@@ -1161,6 +1171,7 @@ samadhi
 samadhis
 saman
 samans
+samantha
 samara
 samaras
 samariform
@@ -1270,6 +1281,9 @@ samshoo
 samshoos
 samshu
 samshus
+samson
+samsung
+samuel
 samurai
 samurais
 san
@@ -1437,6 +1451,7 @@ sandpit
 sandpits
 sandpump
 sandpumps
+sandra
 sands
 sandshoe
 sandshoes
@@ -1657,6 +1672,7 @@ santonins
 santons
 santoor
 santoors
+santorini
 santos
 santour
 santours
@@ -1830,6 +1846,7 @@ sarabandes
 sarabands
 sarafan
 sarafans
+sarah
 sarajevo
 saran
 sarangi
@@ -1906,6 +1923,7 @@ sardels
 sardine
 sardined
 sardines
+sardinia
 sardining
 sardius
 sardiuses
@@ -2010,6 +2028,7 @@ sasararas
 saser
 sasers
 sash
+sasha
 sashay
 sashayed
 sashaying
@@ -2061,6 +2080,7 @@ sastrugi
 sat
 satai
 satais
+satan
 satang
 satangs
 satanic
@@ -2197,6 +2217,8 @@ satisfy
 satisfying
 satisfyingly
 sative
+satnav
+satnavs
 satori
 satoris
 satrap
@@ -2430,6 +2452,7 @@ savior
 saviors
 saviour
 saviours
+savlon
 savor
 savored
 savorer
@@ -2969,6 +2992,7 @@ scarabs
 scaramouch
 scaramouche
 scaramouches
+scarborough
 scarce
 scarcely
 scarcement
@@ -3036,6 +3060,7 @@ scarlet
 scarleted
 scarleting
 scarlets
+scarlett
 scarmoge
 scarmoges
 scarp
@@ -3723,6 +3748,7 @@ schtoom
 schtuck
 schtucks
 schtum
+schubert
 schuit
 schuits
 schul
@@ -4212,6 +4238,7 @@ scorpaenoid
 scorpaenoids
 scorper
 scorpers
+scorpio
 scorpioid
 scorpioids
 scorpion
@@ -4253,6 +4280,7 @@ scotopia
 scotopias
 scotopic
 scots
+scott
 scottie
 scotties
 scottish
@@ -4583,6 +4611,8 @@ screenlands
 screenlike
 screenplay
 screenplays
+screenprint
+screenprints
 screens
 screensaver
 screensavers
@@ -5387,6 +5417,8 @@ sealine
 sealines
 sealing
 sealings
+sealion
+sealions
 seallike
 sealpoint
 sealpoints
@@ -5556,6 +5588,7 @@ seatrains
 seatrout
 seatrouts
 seats
+seattle
 seatwork
 seatworks
 seawall
@@ -5593,6 +5626,7 @@ seazing
 sebaceous
 sebacic
 sebasic
+sebastian
 sebate
 sebates
 sebesten
@@ -6329,6 +6363,7 @@ selegiline
 selegilines
 selenate
 selenates
+selene
 selenian
 selenic
 selenide
@@ -6396,6 +6431,7 @@ selfward
 selfwards
 selictar
 selictars
+selina
 selkie
 selkies
 sell
@@ -7433,6 +7469,7 @@ sere
 sered
 serein
 sereins
+serena
 serenade
 serenaded
 serenader
@@ -8034,6 +8071,7 @@ severies
 severing
 severities
 severity
+severn
 severs
 severy
 seviche
@@ -8384,6 +8422,7 @@ shakeouts
 shaker
 shakers
 shakes
+shakespeare
 shakeup
 shakeups
 shakier
@@ -8551,6 +8590,7 @@ shands
 shandy
 shandygaff
 shandygaffs
+shane
 shanghai
 shanghaied
 shanghaier
@@ -8566,6 +8606,7 @@ shankpiece
 shankpieces
 shanks
 shannies
+shannon
 shanny
 shans
 shantey
@@ -8967,6 +9008,7 @@ sheets
 sheety
 sheeve
 sheeves
+sheffield
 shegetz
 shehita
 shehitah
@@ -9036,6 +9078,7 @@ shellducks
 shelled
 sheller
 shellers
+shelley
 shellfire
 shellfires
 shellfish
@@ -9393,6 +9436,8 @@ shinnies
 shinning
 shinny
 shinnying
+shinpad
+shinpads
 shinplaster
 shinplasters
 shins
@@ -9481,6 +9526,7 @@ shirker
 shirkers
 shirking
 shirks
+shirley
 shirr
 shirra
 shirralee
@@ -10199,6 +10245,7 @@ shreik
 shreiked
 shreiking
 shreiks
+shrek
 shrew
 shrewd
 shrewder
@@ -10218,6 +10265,7 @@ shrewlike
 shrewmice
 shrewmouse
 shrews
+shrewsbury
 shri
 shriech
 shrieched
@@ -10558,6 +10606,8 @@ siamezing
 sib
 sibb
 sibbs
+siberia
+siberian
 sibilance
 sibilances
 sibilancies
@@ -10607,6 +10657,7 @@ siciliano
 sicilianos
 sicilienne
 siciliennes
+sicily
 sick
 sickbay
 sickbays
@@ -10670,6 +10721,7 @@ sickrooms
 sicks
 siclike
 sics
+sid
 sida
 sidalcea
 sidalceas
@@ -10693,6 +10745,7 @@ sidebars
 sideboard
 sideboards
 sidebones
+sideburn
 sideburned
 sideburns
 sidecar
@@ -11089,6 +11142,9 @@ sikas
 sike
 siker
 sikes
+sikh
+sikhism
+sikhs
 sikorskies
 sikorsky
 silage
@@ -11329,6 +11385,7 @@ silvery
 silvestrian
 silvex
 silvexes
+silvia
 silvical
 silvics
 silvicultural
@@ -11400,6 +11457,7 @@ simnels
 simoleon
 simoleons
 simon
+simone
 simoniac
 simoniacal
 simoniacally
@@ -11485,6 +11543,7 @@ simplistically
 simplists
 simply
 simps
+simpsons
 sims
 simul
 simulacra
@@ -12639,6 +12698,7 @@ skoal
 skoaled
 skoaling
 skoals
+skoda
 skoff
 skoffed
 skoffing
@@ -12793,6 +12853,7 @@ skydives
 skydiving
 skydivings
 skydove
+skye
 skyed
 skyer
 skyers
@@ -14092,6 +14153,8 @@ smartnesses
 smartphone
 smartphones
 smarts
+smartwatch
+smartwatches
 smartweed
 smartweeds
 smarty
@@ -14637,6 +14700,7 @@ snaky
 snap
 snapback
 snapbacks
+snapchat
 snapdragon
 snapdragons
 snaphance
@@ -15203,6 +15267,7 @@ snowclone
 snowclones
 snowdome
 snowdomes
+snowdon
 snowdrift
 snowdrifts
 snowdrop
@@ -15605,6 +15670,7 @@ socle
 socles
 socman
 socmen
+socrates
 socs
 sod
 soda
@@ -16120,6 +16186,7 @@ soloing
 soloist
 soloistic
 soloists
+solomon
 solon
 solonchak
 solonchaks
@@ -16458,6 +16525,7 @@ songwriting
 songwritings
 sonhood
 sonhoods
+sonia
 sonic
 sonically
 sonicate
@@ -16531,6 +16599,7 @@ sonsy
 sontag
 sontags
 sonties
+sony
 soochong
 soochongs
 sooey
@@ -16622,6 +16691,8 @@ sopapillas
 soph
 sopheric
 sopherim
+sophia
+sophie
 sophies
 sophism
 sophisms
@@ -17112,6 +17183,7 @@ souterrain
 souterrains
 souters
 south
+southampton
 southbound
 southeast
 southeaster
@@ -19872,6 +19944,7 @@ springeing
 springer
 springers
 springes
+springfield
 springhaas
 springhalt
 springhalts
@@ -20705,6 +20778,7 @@ staffie
 staffing
 staffman
 staffmen
+stafford
 staffrider
 staffriders
 staffroom
@@ -20820,6 +20894,8 @@ staircasings
 staired
 stairfoot
 stairfoots
+stairgate
+stairgates
 stairhead
 stairheads
 stairless
@@ -20893,6 +20969,7 @@ stalenesses
 staler
 stales
 stalest
+stalin
 staling
 stalk
 stalked
@@ -21094,6 +21171,7 @@ stank
 stanked
 stanking
 stanks
+stanley
 stannaries
 stannary
 stannate
@@ -21171,6 +21249,7 @@ starboard
 starboarded
 starboarding
 starboards
+starbucks
 starburst
 starbursts
 starch
@@ -22055,10 +22134,13 @@ stepfather
 stepfathers
 stephane
 stephanes
+stephanie
 stephanite
 stephanites
 stephanotis
 stephanotises
+stephen
+stephenson
 stepladder
 stepladders
 steplike
@@ -22363,6 +22445,7 @@ stewardry
 stewards
 stewardship
 stewardships
+stewart
 stewartries
 stewartry
 stewbum
@@ -22816,6 +22899,7 @@ stiring
 stirk
 stirks
 stirless
+stirling
 stirp
 stirpes
 stirpiculture
@@ -22959,6 +23043,7 @@ stockpilers
 stockpiles
 stockpiling
 stockpilings
+stockport
 stockpot
 stockpots
 stockpunisht
@@ -23762,6 +23847,7 @@ strategizes
 strategizing
 stratego
 strategy
+stratford
 strath
 straths
 strathspey
@@ -23822,6 +23908,7 @@ straughtest
 straughting
 straughts
 straunge
+strauss
 stravage
 stravaged
 stravages
@@ -24545,6 +24632,7 @@ strychninism
 strychninisms
 strychnism
 strychnisms
+stuart
 stub
 stubbed
 stubbie
@@ -24925,6 +25013,7 @@ styte
 styted
 stytes
 styting
+styx
 suabilities
 suability
 suable
@@ -27481,6 +27570,8 @@ sunburst
 sunbursts
 sunchoke
 sunchokes
+suncream
+suncreams
 sundae
 sundaes
 sundari
@@ -27497,6 +27588,7 @@ sunderer
 sunderers
 sundering
 sunderings
+sunderland
 sunderment
 sunderments
 sunders
@@ -27975,6 +28067,7 @@ supergene
 supergenes
 supergiant
 supergiants
+supergirl
 superglacial
 superglue
 superglued
@@ -29191,6 +29284,7 @@ survivors
 survivorship
 survivorships
 sus
+susan
 susceptance
 susceptances
 susceptibilities
@@ -29217,6 +29311,7 @@ suscitations
 suses
 sushi
 sushis
+susie
 suslik
 susliks
 suspect
@@ -29527,6 +29622,7 @@ swanpans
 swans
 swansdown
 swansdowns
+swansea
 swanskin
 swanskins
 swansong
@@ -29928,6 +30024,7 @@ swindlers
 swindles
 swindling
 swindlings
+swindon
 swine
 swineherd
 swineherds
